@@ -1064,6 +1064,40 @@ and that should do it, the overrides are applicable to all files under the front
 
 Here is record of all notable changes made to a Astroid Framework.
 
+## v2.0.2: 3-November-2018
+## Updated
+* Overrides compatible with Joomla 3.9
+
+## Fixes
+* Fixed Mobile menu issue.
+* Improved Articles badge issue.
+* Improved Article rating issue.
+* Improved Dropdown menu.
+
+
+## v2.0.1: 1-November-2018
+## Added
+* Added Global badge option in Article/Blog.
+* Added option 'none' in the main menu and mobile menu (*This disables the mobile menu*).
+
+## Updated
+* Joomla 3.9 updated in quickstart package.
+* Animate.css updated to v3.7.0.
+* Updated Google Fonts.
+* FontAwesome updated to v5.4.2.
+* Register Login module v1.10 updated in the quickstart package.
+
+## Fixes
+* Related posts view improved.
+* Tag Positioning Fixed.
+* Column level responsive settings bug fixed.
+* Article rating improved. All settings are inherited from the Core Joomla Vote plugin now.
+* Removed the duplicated modules_suffix class in the overrides.
+
+## Removed
+* Removed **_custom.scss** file `(Path: astroid_template_zero/scss/_custom.scss)`
+* Removed **rating.php** file `(Path: astroid-template-zero/frontend/blog/modules/rating.php)`
+
 ## v2.0.0: 16-October-2018
 
 ## Added
