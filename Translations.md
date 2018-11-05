@@ -6,13 +6,18 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 
 Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 
+## French (fr-FR)
+Download [here](https://github.com/joomdev/Astroid-Framework/blob/master/translations/fr-FR/astroid-fr-FR-j3x.zip).
+
+Thanks to _**Serge Billon**_ at **https://www.web54.fr** for helping out with the French translation.
+
 
 
 # Upcoming Translations
 ### French
 ### German
 ### Spanish
-
+### Czech
 
 
 If you'd like to help translate Astroid in your lanaguge, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
