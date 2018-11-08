@@ -25,12 +25,12 @@ In order to Install, click the `browse for file` button and select the download 
 
 After installation, you will be notified with a success notification as following screen.
 
-![Installation Successfull](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/sucess_installation.png)
+![Installation Successfull](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/sucess_installation.png)
 
 ## Setting Astroid as the default template
 
 You can now navigate to `Extensions >> Templates >> Styles` and set Astroid as your default template by clicking the (star) icon next to the template.
-![Set Astroid as your Default template](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/set_default.png)
+![Set Astroid as your Default template](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/set_default.png)
 # Template Options
 Template options are divided in multiple sections and then sub sections under them. You can see the sections on the left side of the screen and we will go through all the sections one by one.
 ## Basic
@@ -51,9 +51,9 @@ Color | inherit | Here you can set the color of the animated element of a preloa
 Background | inherit | Here you can select the preloader background color which is to be displayed as a background for the preloader.
 Size | inherit | This option allow you to set the size of the preloader.
 
-![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/preloader.png)
+![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader.png)
 
-![preloader style icon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/preloader_style_icon.png)
+![preloader style icon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader_style_icon.png)
 
 Preloader is rendered from the following file, learn more about astroid overrides [here](#frontend-folder-overrides).
 ```html
@@ -74,7 +74,7 @@ Shape | Circle | You can select Back to top Icon shape i.e. `Circle`, `Round` an
 ### Back To Top Button On Mobile
 By Default the Back to Top Button will be enabled on mobile, disable the button if you don’t want this feature in mobile view.
 
-![backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/back_to_top.png)
+![backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/back_to_top.png)
 Back To Top button is rendered from the following file, learn more about astroid overrides [here](#frontend-folder-overrides).
 ```html
 ROOT/templates/astroid_template_zero/frontend/backtotop.php
@@ -92,7 +92,7 @@ Background Position | Center Top | Choose the position for the background image 
 Background Attachment | Fixed | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it` *(Select fixed if you want have parallax scrolling effect)*
 
 
-![Layoutsetting2](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/layout_settings.png)
+![Layoutsetting2](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_settings.png)
 
 ## Header
 The header section contains your logo, mega menu, module menu & off canvas menu. Disabling the header would disable all these elements.
@@ -122,7 +122,7 @@ You can select from the dropdown list which Joomla! menu you’d like to publish
 ### Mobile Menu
 You can select from the dropdown list which Joomla! menu you’d like to publish as your mobile menu.
 
-![Header settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/header_settings.png)
+![Header settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_settings.png)
 
 ### Logo Options
 You can select a logo for desktop view, mobile view and sticky header.
@@ -148,7 +148,7 @@ Sticky Header on Desktop | Sticky | You can select whether you need the header t
 Sticky Header on Tablets | Sticky | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in Tablet view.
 Sticky Header on Mobile | Sticky | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in mobile view.
 
-![Header logo settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/header_logo_settings.png)
+![Header logo settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_logo_settings.png)
 
 ### OffCanvas Menu
 Here you can customize Off-Canvas style for your site. This is how an off-canvas menu works: The user clicks an icon or performs some sort of action (e.g. slide in on Top , Reveal , Push ) that results in a vertical navigation menu sliding into the screen from off canvas.
@@ -159,7 +159,7 @@ Toggle Visibility | Always | You can select whether you need offcanvas enabled o
 Panel Width | 240 | You can set the width of the offcanvas navbar (in pixels), default is 240px.
 Off canvas Animation | Slide in on Top | You can select the animation that will be used for opening the offcanvas bar.
 
-![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/header_offcanvas_settings.png)
+![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_offcanvas_settings.png)
 
 ### Animation
 Here you can customize the dropdown animation for both the mega menu as well as for dropdown menu. You can control the speed of an animation by setting a value with the range indicator in a horizontal fashion and also ease in and ease out the animation.
@@ -170,7 +170,7 @@ Option | Default | Description
 Animation speed | 300 ms | Set a value by moving an indicator in a horizontal fashion.
 Easing | Linear | You can select the animation from dropdown list.
 
-![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/header_animation_settings.png)
+![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_animation_settings.png)
 
 ## Colors
 This section allows you to style the color schemes on your site.
@@ -186,7 +186,7 @@ Text Color | #333 | Set the Text color of the Body Content.
 Link Color | #007bff | Set the color of the link in the Body Content.
 Link Hover Color | #007bff | Set the color for hovered links; links hover when the mouse moves over it.
 
-![bodycolor](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/body_color.png)
+![bodycolor](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/body_color.png)
 
 ### Header 
 
@@ -200,7 +200,7 @@ Logo Text Color | #007bff  | Set color for your text logo.
 Logo Tag Line Color | #007bff  | Set color for Tag Line in your text logo.
 Backgroud Color for sticky header | #fff | Set background color of the Sticky Header.
 
-![header-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/header_color.png)
+![header-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_color.png)
 
 ### Main Menu
 
@@ -212,7 +212,7 @@ Link Color | #333 | Set the link color for the main menu.
 Link Hover Color | #007bff | Set the link hover color for the main menu.
 Link Active Color | #007bff | Set the appearance of a link while it is being activated.
 
-![mainmenu-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/main_menucolor.png)
+![mainmenu-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/main_menucolor.png)
 
 ### Dropdown Menu
 
@@ -227,7 +227,7 @@ Hover Background Color | #007bff | Set the Background color for the hovered link
 Active Link Color | #fff | Set the color for the active links; links become active once you click on them.
 Active Background Color | #007bff | Set the Background color for the active links.
 
-![dropdownmenu-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/dropdown_menucolor.png)
+![dropdownmenu-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/dropdown_menucolor.png)
 
 ### Off-Canvas
 
@@ -241,12 +241,12 @@ Link Color | #333 | Set the color of the link in the Off-Canvas menu for menu an
 Active Link Color | #fff | Set the color for the active links (links become active once you click on them).
 Active Background Color | #007bff |Set the Background color for the active links.
 
-![offcanvas-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/offcanvas_color.png)
+![offcanvas-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/offcanvas_color.png)
 
 ## Layout Manager
 Layout manager provides the ability to build flexible layout from the collection of available elements. A layout consist of sections, grids and  elements that can be easily managed with the built in drag and drop functionality. It allows customization of each section with Design Settings, Responsive Settings, Animation Settings and others.
 
-![layout](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/Layout.png)
+![layout](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/Layout.png)
 
 ### Layout Structure
 
@@ -288,7 +288,7 @@ Elements and section both have same edit options i.e General Settings, Design Se
 
 * **General Settings:** general settings have options to set module position, Title, Custom Class and Custom ID of an element.
 
-![general-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/layout_general.png)
+![general-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_general.png)
 
 * **Design Settings:** In this we have Animation and Custom Background options. To enable Background options we need to switch on the Custom Background Option.
 
@@ -304,7 +304,7 @@ Select a Background Attachment | Inherit | Set the background image attachment s
 Select a Background Position | Inherit | Choose the position for the background image from the Dropdown list.
 Background Video | None | Set the background video for the particular column
 
-![design-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/layout_design.png)
+![design-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_design.png)
 
 * **Animation Settings:** Here you will get different animation options which make possible to animate particular column, section and element. You can define animation delay time which will specify a delay for the start of an animation.
 
@@ -320,7 +320,7 @@ Hide on Medium device | Enable to hide this section on Medium Devices.
 Hide on Large Device |  Enable to hide this section on Large Devices.                                                   
 Hide on Extra Large Device | Enable to hide this section on Extra-Large Devices.
 
-![responsive-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/layout_responsive.png)
+![responsive-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_responsive.png)
 
 ## Typography
 This is a fully customizable font-related section. You can change the fonts and their style accordingly, you can easily customize typography for all body text and the Responsive Headings, that define the Headings H1-H6.
@@ -340,7 +340,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
 
-![bodytypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/body_typography.png)
+![bodytypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/body_typography.png)
 
 
 ### Menu Typography
@@ -357,7 +357,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![menutypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/menu_typography.png)
+![menutypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/menu_typography.png)
 
 
 ### SubMenu Typography
@@ -374,7 +374,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![submenutypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/submenu_typograpghy.png)
+![submenutypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/submenu_typograpghy.png)
 
 
 ### Headings (H1-H6) Typography
@@ -397,7 +397,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`. 
 
-![h1typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/h1typography.png)
+![h1typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h1typography.png)
 
 
 * **H2 Typography**
@@ -415,7 +415,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![h2typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/h2typography.png)
+![h2typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h2typography.png)
 
 
 * **H3 Typography**
@@ -433,7 +433,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![h3typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/h3typography.png)
+![h3typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h3typography.png)
 
 * **H4 Typography**
 
@@ -450,7 +450,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![h4typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/h4typography.png)
+![h4typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h4typography.png)
 
 
 * **H5 Typography**
@@ -468,7 +468,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![h5typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/h5typography.png)
+![h5typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h5typography.png)
 
 
 * **H6 Typography**
@@ -486,7 +486,7 @@ Line Height | 1 | line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
-![h6typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/h6typography.png)
+![h6typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h6typography.png)
 
 
 ## Article/Blog
@@ -506,18 +506,18 @@ The article type icon can be customize in the Administrator (Back-end) by clicki
 ###### Regular: 
 Same as of the default joomla article.
 
-![Regular type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_regular.png)
+![Regular type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_regular.png)
 
 ###### Video: 
 Select the video type and enter the respective video URL.  
 For both YouTube video ID and Vimeo ID. First, go to the video webpage. Copy the URL and you just need to paste in the Video URL field.
 
-![Video type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_video.png)
+![Video type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_video.png)
 
 ###### Gallery: 
 For Gallery Type article you need to upload a Gallery Image and define a title and a small description for it. You can add multiple Items to your article.
 
-![Gallery type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_gallery.png)
+![Gallery type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_gallery.png)
 
 ###### Audio: 
 You can Choose from Soundcloud or spotify.
@@ -525,17 +525,17 @@ To get an embed code for your track or playlist, click the 'Share' button below 
 
 For Spotify : To retrieve a Spotify song URL, on the web player click on the three dots on a song and choose copy song Link and then copy and paste it in the spotify field.
 
-![Audio type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_audio.png)
+![Audio type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_audio.png)
 
 ###### Review:
 You can easily add a detail review for your single article by giving star rating followed by detail description.
 
-![Review type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_review.png)
+![Review type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_review.png)
 
 ###### Qoute:
 You can add words from a text or speech written or spoken by another person or author. 
 
-![Qoute type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_qoute.png)
+![Qoute type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_qoute.png)
 
 ###### Article Badge
 Use article badge to indicate a specific post. It will appear on the top left corner of the respective post. Here you will get the option to choose between predefined badges or you can create your own.
@@ -549,7 +549,7 @@ Enables this option shows the estimated reading time of article.
 #### Author Info: 
 The Author information is displays underneath the article, the author information is updated the in the Author profile in User Tab.
 
-![Authorinfo](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/user.png)
+![Authorinfo](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/user.png)
 
 #### Article Rating: 
 Article rating/review shows the star rating for a single article and allows user to give a star rating.
@@ -572,13 +572,13 @@ Open grapgh allows you to identify which elements of your page you want to show 
 Here you don't need to mess with scripts or tags. Simply add your Facebook App ID and Twitter Username.
 You can even set different OG Title, OG Description and OG Image for each article.
 
-![Opengrapgh](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/open_grapgh.png)
+![Opengrapgh](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/open_grapgh.png)
 
 #### Comments
 This option allows a comment system on the each article post so that users will be able to leave comments under their own name.
 Choose between the platforms facebook, disqus, HyperComments or IntenseDebate.
 
-![Article/Blog](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/article_blog.png)
+![Article/Blog](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_blog.png)
 
 ## Custom Code
 
@@ -592,7 +592,7 @@ Space before `</body>`| none | For the javascript before `</body>`
 Custom CSS | none | Here you can add custom CSS to add your own styles or overwrite default CSS, Wrapped within `<style>` tags.
 Custom JS | none | Here you can add custom javascript code here, Wrapped within `<script>` tags.
 
-![customcode](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/custom_code.png)
+![customcode](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/custom_code.png)
 
 ## Social Profile
 
@@ -631,7 +631,7 @@ In this section we have in all 21 types of Predefined Social Profiles and also t
   21. VK
   
   
-![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/social.png)
+![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/social.png)
 
 ## Miscellaneous
 
@@ -648,7 +648,7 @@ Custom HTML | none | Here we can enter the text that displays in the copyright b
 Module Position | astroid-footer | Select a suitable module position where you want to display this feature.
 Featue Load Position | After module | If there are other module(s) published to this module position, you can select to display the content of this feature either below or after the module(s) published to this position.
 
-![Copyright](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/copyright.png)
+![Copyright](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/copyright.png)
 
 ### Contact Information
 
@@ -665,7 +665,7 @@ Open Hours | none | Add Opening hour here. Leave blank if not required.
 Address | none | Add your address here. Leave blank if not required.
 Display | icons | Here you can choose to get the information (Phone number ,mobile number, Email, Open hours and Address) displays with Text or Icons.
 
-![miscontact](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/contact_information.png)
+![miscontact](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/contact_information.png)
 
 ### Coming Soon
 
@@ -685,7 +685,7 @@ Background Repeat | No Repeat | Set if/how a background image will be repeated.
 Background Size | Inherit | This property specifies the size of the background images.
 Background Position | Center Top | This property sets the starting position of a background image.
 
-![miscomingsoon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/coming_soon.png)
+![miscomingsoon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/coming_soon.png)
 
 ### 404 Error
 
@@ -699,7 +699,7 @@ Logo | default template logo | Set a logo for 404 Error Page, default template l
 Call To Action | text | Enter text to dislay on Call To Action Button.
 404 Page Content | tinyMCE | Enter the content of your 404 page.
 
-![mis404](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/404error.png)
+![mis404](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/404error.png)
 
 ### Favicon
 
@@ -709,7 +709,7 @@ Option | Default | Description
 ------- | ----------- | -----------
 Favicon image | none | Select an icon for a favicon, also known as a shortcut icon, website icon, tab icon, URL icon, or bookmark icon.
 
-![favicon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/favicon.png)
+![favicon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/favicon.png)
 
 ## Astroid Mega Menu
 A mega menu is defined as a drop down interface that is triggered by the user hovering over a link or defined area. This dropdown usually shows all options in one main, mega-panel and oftentimes groups related topics into categories. In this section you can configure menu options.
@@ -730,7 +730,7 @@ Custom CSS Class | allows you to add Custom CSS Class(es) to the menu item.
 
 * By enabling Mega Menu you can easily create and customize Mega Menu with sub menu items and modules, offers you different layouts with drag and drop menu building system. Each menu item contains Astroid Menu Options which provides ability to add rows, columns, links and more to a mega menu.
 
-![megamenu](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/mega_menu.png)
+![megamenu](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/mega_menu.png)
 
 Option | Description
 ------- | -----------
@@ -766,7 +766,7 @@ Banner Layout | You can set Banner Layout as Container or Container Fluid, The c
 
 `NOTE: In order to make this feature work you have to publish the Banner element using the layout manager.`
 In Layout Manager Add a Section where you want to show your banner and select a Banner Element in it.
-![banner](https://cdn.joomdev.com/documentation/astroid-framework/images/v2.0.0/banner.png)
+![banner](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/banner.png)
 
 # Developer Documentation
 
