@@ -26,3 +26,6 @@ Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 
 
 If you'd like to help translate Astroid in your lanaguge, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
+
+
+_P.S. we know flags don't represent languages, however they just make this boring page a little exciting :-)._
