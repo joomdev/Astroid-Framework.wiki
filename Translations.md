@@ -9,7 +9,7 @@ Thanks to _**Serge Billon**_ at **www.web54.fr** for helping out with the French
 ## German (de-DE) :de:
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/de-DE/astroid-de-DE-j3x.zip).
 
-Thanks to _**Belim H**_ at **www.mirinsoft.com** for helping out with the German translation.
+Thanks to _**Belmin Hasanovic**_ at **www.mirinsoft.com** for helping out with the German translation.
 
 ## Polish (pl-PL) :poland: 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/pl-PL/astroid-pl-PL-j3x.zip).
