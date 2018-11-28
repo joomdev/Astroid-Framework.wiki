@@ -44,12 +44,12 @@ Under the Basic section you have the following settings
 
 This option allows you to enable or disable the preloader for the site. It is displayed while the content is being loaded.
 
-Option | Default | Description
---------- | ------- | -----------
-Animation | none | Here you can select the animation for the preloader from the list.
-Color | inherit | Here you can set the color of the animated element of a preloader.
-Background | inherit | Here you can select the preloader background color which is to be displayed as a background for the preloader.
-Size | inherit | This option allow you to set the size of the preloader.
+Option  | Description
+--------- | -----------
+Animation  | Here you can select the animation for the preloader from the list.
+Color  | Here you can set the color of the animated element of a preloader.
+Background  | Here you can select the preloader background color which is to be displayed as a background for the preloader.
+Size  | This option allow you to set the size of the preloader.
 
 ![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader.png)
 
@@ -63,13 +63,13 @@ ROOT/templates/astroid_template_zero/frontend/preloader.php
 
 The "Back to top" button allows you to scroll smoothly to the top of the page with one click. This option allows you to show/hide the back to top button. This Button will display at the bottom right corner of the page after the user scrolls down a bit.
 
-Option | Default | Description
---------- | ------- | -----------
-Icon | top-arrow | Here you can select the icon style for your Back to top Button from the dropdown list.
-Icon Size | default | You can easily set the size of the icon in pixel to it’s is maximum value by moving an indicator in a horizontal fashion.
-Color | inherit | Here you can set the icon color for back to top button.
-Background | inherit | You can set the background color for back to top button.
-Shape | Circle | You can select Back to top Icon shape i.e. `Circle`, `Round` and `Square`
+Option  | Description
+---------  | -----------
+Icon | Here you can select the icon style for your Back to top Button from the dropdown list.
+Icon Size  | You can easily set the size of the icon in pixel to it’s is maximum value by moving an indicator in a horizontal fashion.
+Color  | Here you can set the icon color for back to top button.
+Background  | You can set the background color for back to top button.
+Shape  | You can select Back to top Icon shape i.e. `Circle`, `Round` and `Square`
 
 ### Back To Top Button On Mobile
 By Default the Back to Top Button will be enabled on mobile, disable the button if you don’t want this feature in mobile view.
@@ -83,13 +83,13 @@ ROOT/templates/astroid_template_zero/frontend/backtotop.php
 
 You can use two main layouts for your site, Full-Width or Boxed. The full-width layout is the default layout for the template and it displays your content centered whereas in the boxed layout you can apply a background to your body and all your content will still be centered with the background flowing around it.
 
-Option | Default | Description
------------------- | ------- | -----------
-Background Image | none | Select a Background Image for boxed layout.
-Background Repeat | No-Repeat | Allows you to choose the repeat for the background image. You can select All Repeat, horizontal repeat, vertical repeat or disable repeat of the image.
-Background Size | inherit | Adjust the background image displaying. You can select one of the following values: `cover`, `contain` and `inherit`.
-Background Position | Center Top | Choose the position for the background image from the Dropdown list.
-Background Attachment | Fixed | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it` *(Select fixed if you want have parallax scrolling effect)*
+Option | Description
+------------------  | -----------
+Background Image | Select a Background Image for boxed layout.
+Background Repeat | Allows you to choose the repeat for the background image. You can select All Repeat, horizontal repeat, vertical repeat or disable repeat of the image.
+Background Size  | Adjust the background image displaying. You can select one of the following values: `cover`, `contain` and `inherit`.
+Background Position  | Choose the position for the background image from the Dropdown list.
+Background Attachment | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it` *(Select fixed if you want have parallax scrolling effect)*
 
 
 ![Layoutsetting2](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_settings.png)
@@ -141,23 +141,23 @@ There are 2 different ways you can show the sticky header
 * Sticky: A Sticky or Fixed header appears when a page is scrolled down.
 * Sticky on Scroll up: Sticky Header only appears when scrolled up to the page. 
 
-Option | Default | Description
------------------- | ------- | -----------
-Sticky Header Logo | none | Select an image for your sticky header logo (*Sticky header logo is only for desktop and will not be visible on the mobile sticky header*).
-Sticky Header on Desktop | Sticky | You can select whether you need the header to be sticky at all times or sticky on scroll up.
-Sticky Header on Tablets | Sticky | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in Tablet view.
-Sticky Header on Mobile | Sticky | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in mobile view.
+Option | Description
+------------------ | -----------
+Sticky Header Logo | Select an image for your sticky header logo (*Sticky header logo is only for desktop and will not be visible on the mobile sticky header*).
+Sticky Header on Desktop  | You can select whether you need the header to be sticky at all times or sticky on scroll up.
+Sticky Header on Tablets  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in Tablet view.
+Sticky Header on Mobile  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in mobile view.
 
 ![Header logo settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_logo_settings.png)
 
 ### OffCanvas Menu
 Here you can customize Off-Canvas style for your site. This is how an off-canvas menu works: The user clicks an icon or performs some sort of action (e.g. slide in on Top , Reveal , Push ) that results in a vertical navigation menu sliding into the screen from off canvas.
 
-Option | Default | Description
------------------- | ------- | -----------
-Toggle Visibility | Always | You can select whether you need offcanvas enabled on desktop or mobile only or you can have it displayed at all time.
-Panel Width | 240 | You can set the width of the offcanvas navbar (in pixels), default is 240px.
-Off canvas Animation | Slide in on Top | You can select the animation that will be used for opening the offcanvas bar.
+Option | Description
+------------------ | -----------
+Toggle Visibility  | You can select whether you need offcanvas enabled on desktop or mobile only or you can have it displayed at all time.
+Panel Width | You can set the width of the offcanvas navbar (in pixels), default is 240px.
+Off canvas Animation | You can select the animation that will be used for opening the offcanvas bar.
 
 ![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_offcanvas_settings.png)
 
@@ -179,12 +179,12 @@ This section allows you to style the color schemes on your site.
 
 Here you can configure color settings for the body.
 
-Option | Default | Description
-------- | ----------- | -----------
-Background Color | #eee | Allows you to set the default Background color for the body for the whole site.
-Text Color | #333 | Set the Text color of the Body Content.
-Link Color | #007bff | Set the color of the link in the Body Content.
-Link Hover Color | #007bff | Set the color for hovered links; links hover when the mouse moves over it.
+Option  | Description
+------- | -----------
+Background Color | Allows you to set the default Background color for the body for the whole site.
+Text Color | Set the Text color of the Body Content.
+Link Color | Set the color of the link in the Body Content.
+Link Hover Color | Set the color for hovered links; links hover when the mouse moves over it.
 
 ![bodycolor](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/body_color.png)
 
@@ -192,13 +192,13 @@ Link Hover Color | #007bff | Set the color for hovered links; links hover when t
 
 Here you can set the Header color schemes for your site.
 
-Option | Default | Description
-------- | ----------- | -----------
-Background Color | #333 | Allows you to set the default Background color for the Header section for the whole site.
-Text Color | #fff | Set the Text color for the Header section.
-Logo Text Color | #007bff  | Set color for your text logo.
-Logo Tag Line Color | #007bff  | Set color for Tag Line in your text logo.
-Backgroud Color for sticky header | #fff | Set background color of the Sticky Header.
+Option | Description
+------- | -----------
+Background Color | Allows you to set the default Background color for the Header section for the whole site.
+Text Color | Set the Text color for the Header section.
+Logo Text Color  | Set color for your text logo.
+Logo Tag Line Color | Set color for Tag Line in your text logo.
+Backgroud Color for sticky header | Set background color of the Sticky Header.
 
 ![header-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_color.png)
 
@@ -206,11 +206,11 @@ Backgroud Color for sticky header | #fff | Set background color of the Sticky He
 
 Here you can set the Main Menu color schemes for your site.
 
-Option | Default | Description
-------- | ----------- | -----------
-Link Color | #333 | Set the link color for the main menu.
-Link Hover Color | #007bff | Set the link hover color for the main menu.
-Link Active Color | #007bff | Set the appearance of a link while it is being activated.
+Option | Description
+------- | -----------
+Link Color | Set the link color for the main menu.
+Link Hover Color | Set the link hover color for the main menu.
+Link Active Color | Set the appearance of a link while it is being activated.
 
 ![mainmenu-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/main_menucolor.png)
 
@@ -218,14 +218,14 @@ Link Active Color | #007bff | Set the appearance of a link while it is being act
 
 Here you can set the Dropdown color schemes for your site.
 
-Option | Default | Description
-------- | ----------- | -----------
-Background Color | #fff  |Allows you to set the default Background color for the Dropdown menu.
-Link Color | #333 | Set the color of the link in the dropdown menu for submenu items.
-Hover Link Color | #fff | Set the color for hovered links; links hover when the mouse moves over it.
-Hover Background Color | #007bff | Set the Background color for the hovered links.
-Active Link Color | #fff | Set the color for the active links; links become active once you click on them.
-Active Background Color | #007bff | Set the Background color for the active links.
+Option | Description
+------- | -----------
+Background Color | Allows you to set the default Background color for the Dropdown menu.
+Link Color  | Set the color of the link in the dropdown menu for submenu items.
+Hover Link Color | Set the color for hovered links; links hover when the mouse moves over it.
+Hover Background Color | Set the Background color for the hovered links.
+Active Link Color | Set the color for the active links; links become active once you click on them.
+Active Background Color | Set the Background color for the active links.
 
 ![dropdownmenu-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/dropdown_menucolor.png)
 
@@ -233,13 +233,13 @@ Active Background Color | #007bff | Set the Background color for the active link
 
 Here you can set the Off-Canvas color schemes for your site.
 
-Option | Default | Description
-------- | ----------- | -----------
-Background Color | #fff |Set the default Background color for the Off-Canvas Menu.
-Text Color | #007bff |Set the Text color for the menu items in the Off-Canvas.
-Link Color | #333 | Set the color of the link in the Off-Canvas menu for menu and Sub-menu items.
-Active Link Color | #fff | Set the color for the active links (links become active once you click on them).
-Active Background Color | #007bff |Set the Background color for the active links.
+Option  | Description
+------- | -----------
+Background Color  |Set the default Background color for the Off-Canvas Menu.
+Text Color |Set the Text color for the menu items in the Off-Canvas.
+Link Color | Set the color of the link in the Off-Canvas menu for menu and Sub-menu items.
+Active Link Color | Set the color for the active links (links become active once you click on them).
+Active Background Color |Set the Background color for the active links.
 
 ![offcanvas-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/offcanvas_color.png)
 
@@ -294,15 +294,15 @@ Elements and section both have same edit options i.e General Settings, Design Se
 
 Following are the options for Background in Design Settings:
 
-Option | Default | Description
-------- | ----------- | -----------
-Background Color | None | Set the Background color for the particular column
-Background Image | None | Set the Background image for the particular column
-Select Background Repeat | Inherit | Set the Background image of the particular column
-Select a background Size | Inherit | Adjust the background image displaying. You can select one of the following values: `cover`, `contain` and `inherit`
-Select a Background Attachment | Inherit | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it`
-Select a Background Position | Inherit | Choose the position for the background image from the Dropdown list.
-Background Video | None | Set the background video for the particular column
+Option | Description
+------- | -----------
+Background Color | Set the Background color for the particular column
+Background Image | Set the Background image for the particular column
+Select Background Repeat | Set the Background image of the particular column
+Select a background Size | Adjust the background image displaying. You can select one of the following values: `cover`, `contain` and `inherit`
+Select a Background Attachment | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it`
+Select a Background Position | Choose the position for the background image from the Dropdown list.
+Background Video  | Set the background video for the particular column
 
 ![design-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_design.png)
 
@@ -329,15 +329,15 @@ This is a fully customizable font-related section. You can change the fonts and 
 
 It allows you to adjust typography settings for the Body on the site. If default selected then properties will inherit from CSS code.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Nunito | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 400 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 1 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
 
 ![bodytypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/body_typography.png)
@@ -346,16 +346,16 @@ Text Transform | none | Set the font transformation, if needed (uppercase, capit
 ### Menu Typography
 This section allows to adjust typography settings for the Menu. If inherit selected then property will inherit its value from body typography properties.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 500 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 0.7 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![menutypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/menu_typography.png)
 
@@ -363,16 +363,16 @@ Font-Color | #000 | set the color of the text. The color is specified by: `color
 ### SubMenu Typography
 This section allows to adjust typography settings for the SubMenu. If inherit selected then property will inherit its value from body typography properties. 
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 500 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 0.7 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing |Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform |Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![submenutypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/submenu_typograpghy.png)
 
@@ -386,16 +386,16 @@ This section allows to adjust typography settings for the headings(H1-H6) used o
 
 This section control the typography for all H1 headings.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 700 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 3.5 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`. 
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`. 
 
 ![h1typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h1typography.png)
 
@@ -404,16 +404,16 @@ Font-Color | #000 | set the color of the text. The color is specified by: `color
 
 This section control the typography for all H2 headings.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 600 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 3 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height| line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![h2typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h2typography.png)
 
@@ -422,16 +422,16 @@ Font-Color | #000 | set the color of the text. The color is specified by: `color
 
 This section control the typography for all H3 headings.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 500 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 2 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![h3typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h3typography.png)
 
@@ -439,16 +439,16 @@ Font-Color | #000 | set the color of the text. The color is specified by: `color
 
 This section control the typography for all H4 headings.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 500 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 1.5 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![h4typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h4typography.png)
 
@@ -457,16 +457,16 @@ Font-Color | #000 | set the color of the text. The color is specified by: `color
 
 This section control the typography for all H5 headings.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 500 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 1 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing | Set the needed distance between letters.
+Line Height |line-height property specifies the height of a line.
 Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![h5typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h5typography.png)
 
@@ -475,16 +475,16 @@ Font-Color | #000 | set the color of the text. The color is specified by: `color
 
 This section control the typography for all H6 headings.
 
-Option | Default | Description
-------- | ----------- | -----------
-Font Family | Arial, Helvetica, sans-serif | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
-Alt Font Family | Arial, Helvetica, sans-serif | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | 500 | Select the font weight from the list, it will define how bold your text are.
-Font Size | 0.7 | Set the font size you need to use in the text element.
-Letter Spacing | 0 | Set the needed distance between letters.
-Line Height | 1 | line-height property specifies the height of a line.
-Text Transform | none | Set the font transformation, if needed (uppercase, capitalize and lowercase).
-Font-Color | #000 | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
+Option | Description
+------- | -----------
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Alt Font Family |If the browser does not support the first font family, it tries the Alternate font family.
+Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Size | Set the font size you need to use in the text element.
+Letter Spacing |Set the needed distance between letters.
+Line Height | line-height property specifies the height of a line.
+Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
+Font-Color | set the color of the text. The color is specified by: `color name - like "red"` , `HEX value - like "#ff0000"` , `RGB value - like "rgb(255,0,0)"`.
 
 ![h6typogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/h6typography.png)
 
@@ -520,10 +520,10 @@ For Gallery Type article you need to upload a Gallery Image and define a title a
 ![Gallery type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_gallery.png)
 
 ###### Audio: 
-You can Choose from Soundcloud or spotify.
+You can Choose from SoundCloud or Spotify.
 To get an embed code for your track or playlist, click the 'Share' button below the waveform and an overlay will appear. Click on the embed tab to view what options you have to embed your player. Copy-paste the embed code in the code editor.
 
-For Spotify : To retrieve a Spotify song URL, on the web player click on the three dots on a song and choose copy song Link and then copy and paste it in the spotify field.
+For Spotify : To retrieve a Spotify song URL, on the web player click on the three dots on a song and choose copy song Link and then copy and paste it in the Spotify field.
 
 ![Audio type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_audio.png)
 
@@ -568,7 +568,7 @@ Customize the button you would like to use on your site. Copy the code and paste
 Customize the button you would like to use on your site .Copy the property Id and Paste in the Input field. Under Property Settings page you should see the Property ID.
 
 #### Open Graph
-Open grapgh allows you to identify which elements of your page you want to show when someone share's your page.
+Open Graph allows you to identify which elements of your page you want to show when someone share's your page.
 Here you don't need to mess with scripts or tags. Simply add your Facebook App ID and Twitter Username.
 You can even set different OG Title, OG Description and OG Image for each article.
 
@@ -576,7 +576,7 @@ You can even set different OG Title, OG Description and OG Image for each articl
 
 #### Comments
 This option allows a comment system on the each article post so that users will be able to leave comments under their own name.
-Choose between the platforms facebook, disqus, HyperComments or IntenseDebate.
+Choose between the platforms Facebook, Disqus, HyperComments or IntenseDebate.
 
 ![Article/Blog](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_blog.png)
 
@@ -618,19 +618,9 @@ In this section we have in all 21 types of Predefined Social Profiles and also t
   8. Pinterest
   9. Google Plus
   10. GitHub
-  11. Tumblr
-  12. reddit
-  13. Telegram
-  14. Skype
-  15. Slack
-  16. SoundCloud
-  17. Behance
-  18. Dribbble
-  19. Spotify
-  20. Flickr
-  21. VK
-  
-  
+
+More..
+    
 ![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/social.png)
 
 ## Miscellaneous
@@ -642,11 +632,11 @@ In this section, you can add footer copyright bar, contact Information, customiz
 Copyright is a small section at the bottom of each page. You can Enable or Disable the footer copyright bar, by enabling this section it enables you to edit the content of the bottom copyright information of the page.
 
 
-Option | Default | Description
-------- | ----------- | -----------
-Custom HTML | none | Here we can enter the text that displays in the copyright bar.
-Module Position | astroid-footer | Select a suitable module position where you want to display this feature.
-Featue Load Position | After module | If there are other module(s) published to this module position, you can select to display the content of this feature either below or after the module(s) published to this position.
+Option | Description
+------- |  -----------
+Custom HTML | Here we can enter the text that displays in the copyright bar.
+Module Position | Select a suitable module position where you want to display this feature.
+Feature Load Position | If there are other module(s) published to this module position, you can select to display the content of this feature either below or after the module(s) published to this position.
 
 ![Copyright](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/copyright.png)
 
@@ -654,16 +644,16 @@ Featue Load Position | After module | If there are other module(s) published to 
 
 Here you to add Phone number, Mobile number, Email address, Address and opening hours, also allows to customize the settings where you want to display your Contact Information.
 
-Option | Default | Description
-------- | ----------- | -----------
-Module Position | none | Select a suitable module position where you want to display this feature.
-Featured Load position | After Module | If your selected module position for feature has also module then it will works. This is specially where you want to show this feature, before module or after module.
-Phone Number | none | Add phone number here. Leave blank if not required.
-Mobile Number | none | Add mobille number here. Leave blank if not required.
-Email | none | Add email address here. Leave blank if not required.
-Open Hours | none | Add Opening hour here. Leave blank if not required.
-Address | none | Add your address here. Leave blank if not required.
-Display | icons | Here you can choose to get the information (Phone number ,mobile number, Email, Open hours and Address) displays with Text or Icons.
+Option | Description
+------- | -----------
+Module Position | Select a suitable module position where you want to display this feature.
+Featured Load position | If your selected module position for feature has also module then it will works. This is specially where you want to show this feature, before module or after module.
+Phone Number | Add phone number here. Leave blank if not required.
+Mobile Number | Add mobile number here. Leave blank if not required.
+Email | Add email address here. Leave blank if not required.
+Open Hours | Add Opening hour here. Leave blank if not required.
+Address | Add your address here. Leave blank if not required.
+Display | Here you can choose to get the information (Phone number ,mobile number, Email, Open hours and Address) displays with Text or Icons.
 
 ![miscontact](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/contact_information.png)
 
@@ -673,17 +663,17 @@ Here you can customize the maintenance mode page when your site is under constru
 
 `If we enable the development mode than it will take your site offline and show a static coming soon page`
 
-Option | Default | Description
-------- | ----------- | -----------
-Logo | none | Here you can select a logo which will display on your coming soon Page, default template logo will be displayed if not selected. 
-Background Image | none | You can select a Background image for your coming soon page.
-Title | Coming Soon |  Here you can Enter the Title for your Coming Soon Page which will be displayed when your site is under construction.
-Countdown Date | 2017-05-15 | Here you can set a date for countdown exactly when your site is going to be live.
-Social Icon | Icons will appear those which are configured in social section | Enable social Icon
-Content | none | Enter description for your coming soon page.
-Background Repeat | No Repeat | Set if/how a background image will be repeated.
-Background Size | Inherit | This property specifies the size of the background images.
-Background Position | Center Top | This property sets the starting position of a background image.
+Option | Description
+------- | -----------
+Logo | Here you can select a logo which will display on your coming soon Page, default template logo will be displayed if not selected. 
+Background Image | You can select a Background image for your coming soon page.
+Title | Here you can Enter the Title for your Coming Soon Page which will be displayed when your site is under construction.
+Countdown Date | Here you can set a date for countdown exactly when your site is going to be live.
+Social Icon | Icons will appear those which are configured in social section
+Content | Enter description for your coming soon page.
+Background Repeat |  Set if/how a background image will be repeated.
+Background Size |  This property specifies the size of the background images.
+Background Position |  This property sets the starting position of a background image.
 
 ![miscomingsoon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/coming_soon.png)
 
@@ -691,13 +681,13 @@ Background Position | Center Top | This property sets the starting position of a
 
 Allows you to customize 404 page for your site
 
-Option | Default | Description
-------- | ----------- | -----------
-Show Header | none | Select If want to show header.
-Background Image | none | Set a Background Image for 404 Error Page
-Logo | default template logo | Set a logo for 404 Error Page, default template logo will be used if not selected.
-Call To Action | text | Enter text to dislay on Call To Action Button.
-404 Page Content | tinyMCE | Enter the content of your 404 page.
+Option | Description
+------- | -----------
+Show Header | Select If want to show header.
+Background Image | Set a Background Image for 404 Error Page
+Logo | Set a logo for 404 Error Page, default template logo will be used if not selected.
+Call To Action | Enter text to display on Call To Action Button.
+404 Page Content | Enter the content of your 404 page.
 
 ![mis404](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/404error.png)
 
@@ -705,9 +695,9 @@ Call To Action | text | Enter text to dislay on Call To Action Button.
 
 Allows you to upload your browser URL icon. It's recommended to apply a size of 96x96 pixels to the favicon icon
 
-Option | Default | Description
-------- | ----------- | -----------
-Favicon image | none | Select an icon for a favicon, also known as a shortcut icon, website icon, tab icon, URL icon, or bookmark icon.
+Option  | Description
+------- | -----------
+Favicon image | Select an icon for a favicon, also known as a shortcut icon, website icon, tab icon, URL icon, or bookmark icon.
 
 ![favicon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/favicon.png)
 
@@ -912,7 +902,7 @@ min | min attribute specifies the minimum value for the astroidrange | no
 max | min attribute specifies the maximum value for the astroidrange | no
 step | step attribute specifies the size of each movement (an increment or jump between values) of the astroidrange | no
 postfix | Postfix attribute specifies what to show after range value | no
-prefix | Prefix attribute specifies what to show beforer range value | no
+prefix | Prefix attribute specifies what to show before range value | no
 default | Default attribute specifies the default value of astroidrange like default range start from 70 | no
 
 `Output`
@@ -1103,7 +1093,7 @@ Here is record of all notable changes made to a Astroid Framework.
 ## Added
 * Animation delay now possible on columns, section & element level.
 * **Added new blog article types**: Astroid now comes with inbuilt integration for the following article types.
-Video :: Add youtube or vimeo video (demo: http://bit.ly/2yDmuhH).
+Video :: Add YouTube or Vimeo video (demo: http://bit.ly/2yDmuhH).
 Gallery :: Create an image carousel (demo: http://bit.ly/2yGIDvB).
 Audio :: Add Sound Cloud or Spotify audio (demo: http://bit.ly/2OsaNF9).
 Review :: Add a review with rating's (demo: http://bit.ly/2ynSerL).
