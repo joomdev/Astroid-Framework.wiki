@@ -45,7 +45,7 @@ Under the Basic section you have the following settings
 This option allows you to enable or disable the preloader for the site. It is displayed while the content is being loaded.
 
 Option  | Description
---------- | -----------
+:--------- | :-----------
 Animation  | Here you can select the animation for the preloader from the list.
 Color  | Here you can set the color of the animated element of a preloader.
 Background  | Here you can select the preloader background color which is to be displayed as a background for the preloader.
@@ -64,7 +64,7 @@ ROOT/templates/astroid_template_zero/frontend/preloader.php
 The "Back to top" button allows you to scroll smoothly to the top of the page with one click. This option allows you to show/hide the back to top button. This Button will display at the bottom right corner of the page after the user scrolls down a bit.
 
 Option  | Description
----------  | -----------
+:--------- | :-----------
 Icon | Here you can select the icon style for your Back to top Button from the dropdown list.
 Icon Size  | You can easily set the size of the icon in pixel to it’s is maximum value by moving an indicator in a horizontal fashion.
 Color  | Here you can set the icon color for back to top button.
@@ -84,7 +84,7 @@ ROOT/templates/astroid_template_zero/frontend/backtotop.php
 You can use two main layouts for your site, Full-Width or Boxed. The full-width layout is the default layout for the template and it displays your content centered whereas in the boxed layout you can apply a background to your body and all your content will still be centered with the background flowing around it.
 
 Option | Description
-------------------  | -----------
+:--------- | :-----------
 Background Image | Select a Background Image for boxed layout.
 Background Repeat | Allows you to choose the repeat for the background image. You can select All Repeat, horizontal repeat, vertical repeat or disable repeat of the image.
 Background Size  | Adjust the background image displaying. You can select one of the following values: `cover`, `contain` and `inherit`.
@@ -142,7 +142,7 @@ There are 2 different ways you can show the sticky header
 * Sticky on Scroll up: Sticky Header only appears when scrolled up to the page. 
 
 Option | Description
------------------- | -----------
+:--------- | :-----------
 Sticky Header Logo | Select an image for your sticky header logo (*Sticky header logo is only for desktop and will not be visible on the mobile sticky header*).
 Sticky Header on Desktop  | You can select whether you need the header to be sticky at all times or sticky on scroll up.
 Sticky Header on Tablets  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in Tablet view.
@@ -154,7 +154,7 @@ Sticky Header on Mobile  | You can select whether you need the header to be stic
 Here you can customize Off-Canvas style for your site. This is how an off-canvas menu works: The user clicks an icon or performs some sort of action (e.g. slide in on Top , Reveal , Push ) that results in a vertical navigation menu sliding into the screen from off canvas.
 
 Option | Description
------------------- | -----------
+:--------- | :-----------
 Toggle Visibility  | You can select whether you need offcanvas enabled on desktop or mobile only or you can have it displayed at all time.
 Panel Width | You can set the width of the offcanvas navbar (in pixels), default is 240px.
 Off canvas Animation | You can select the animation that will be used for opening the offcanvas bar.
@@ -164,11 +164,11 @@ Off canvas Animation | You can select the animation that will be used for openin
 ### Animation
 Here you can customize the dropdown animation for both the mega menu as well as for dropdown menu. You can control the speed of an animation by setting a value with the range indicator in a horizontal fashion and also ease in and ease out the animation.
 
-Option | Default | Description
------------------- | ------- | -----------
- Animation| Fade | You can select whether you want animation as fade or slide can also select none if you don't want animation.
-Animation speed | 300 ms | Set a value by moving an indicator in a horizontal fashion.
-Easing | Linear | You can select the animation from dropdown list.
+Option | Description
+:--------- | :-----------
+ Animation| You can select whether you want animation as fade or slide can also select none if you don't want animation.
+Animation speed | Set a value by moving an indicator in a horizontal fashion.
+Easing  | You can select the animation from dropdown list.
 
 ![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_animation_settings.png)
 
@@ -180,7 +180,7 @@ This section allows you to style the color schemes on your site.
 Here you can configure color settings for the body.
 
 Option  | Description
-------- | -----------
+:--------- | :-----------
 Background Color | Allows you to set the default Background color for the body for the whole site.
 Text Color | Set the Text color of the Body Content.
 Link Color | Set the color of the link in the Body Content.
@@ -193,7 +193,7 @@ Link Hover Color | Set the color for hovered links; links hover when the mouse m
 Here you can set the Header color schemes for your site.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Background Color | Allows you to set the default Background color for the Header section for the whole site.
 Text Color | Set the Text color for the Header section.
 Logo Text Color  | Set color for your text logo.
@@ -207,7 +207,7 @@ Backgroud Color for sticky header | Set background color of the Sticky Header.
 Here you can set the Main Menu color schemes for your site.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Link Color | Set the link color for the main menu.
 Link Hover Color | Set the link hover color for the main menu.
 Link Active Color | Set the appearance of a link while it is being activated.
@@ -219,7 +219,7 @@ Link Active Color | Set the appearance of a link while it is being activated.
 Here you can set the Dropdown color schemes for your site.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Background Color | Allows you to set the default Background color for the Dropdown menu.
 Link Color  | Set the color of the link in the dropdown menu for submenu items.
 Hover Link Color | Set the color for hovered links; links hover when the mouse moves over it.
@@ -234,12 +234,12 @@ Active Background Color | Set the Background color for the active links.
 Here you can set the Off-Canvas color schemes for your site.
 
 Option  | Description
-------- | -----------
-Background Color  |Set the default Background color for the Off-Canvas Menu.
-Text Color |Set the Text color for the menu items in the Off-Canvas.
+:--------- | :-----------
+Background Color | Set the default Background color for the Off-Canvas Menu.
+Text Color | Set the Text color for the menu items in the Off-Canvas.
 Link Color | Set the color of the link in the Off-Canvas menu for menu and Sub-menu items.
 Active Link Color | Set the color for the active links (links become active once you click on them).
-Active Background Color |Set the Background color for the active links.
+Active Background Color | Set the Background color for the active links.
 
 ![offcanvas-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/offcanvas_color.png)
 
@@ -295,7 +295,7 @@ Elements and section both have same edit options i.e General Settings, Design Se
 Following are the options for Background in Design Settings:
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Background Color | Set the Background color for the particular column
 Background Image | Set the Background image for the particular column
 Select Background Repeat | Set the Background image of the particular column
@@ -313,11 +313,11 @@ Background Video  | Set the background video for the particular column
 Following are the options for ResponsiveSettings:
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Hide on Extra Small device | Enable to hide this section on Extra small Devices.                                   
 Hide on Small Device | Enable to hide this section on Small Devices.                                                    
 Hide on Medium device | Enable to hide this section on Medium Devices.                                             
-Hide on Large Device |  Enable to hide this section on Large Devices.                                                   
+Hide on Large Device | Enable to hide this section on Large Devices.                                                   
 Hide on Extra Large Device | Enable to hide this section on Extra-Large Devices.
 
 ![responsive-settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_responsive.png)
@@ -330,7 +330,7 @@ This is a fully customizable font-related section. You can change the fonts and 
 It allows you to adjust typography settings for the Body on the site. If default selected then properties will inherit from CSS code.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -347,7 +347,7 @@ Text Transform | Set the font transformation, if needed (uppercase, capitalize a
 This section allows to adjust typography settings for the Menu. If inherit selected then property will inherit its value from body typography properties.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -364,7 +364,7 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 This section allows to adjust typography settings for the SubMenu. If inherit selected then property will inherit its value from body typography properties. 
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -387,7 +387,7 @@ This section allows to adjust typography settings for the headings(H1-H6) used o
 This section control the typography for all H1 headings.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -405,7 +405,7 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 This section control the typography for all H2 headings.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -423,7 +423,7 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 This section control the typography for all H3 headings.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -440,7 +440,7 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 This section control the typography for all H4 headings.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -458,7 +458,7 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 This section control the typography for all H5 headings.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -476,7 +476,7 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 This section control the typography for all H6 headings.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
 Alt Font Family |If the browser does not support the first font family, it tries the Alternate font family.
 Font Weight | Select the font weight from the list, it will define how bold your text are.
@@ -584,13 +584,13 @@ Choose between the platforms Facebook, Disqus, HyperComments or IntenseDebate.
 
 Here we can add Custom CSS , Custom Javascript 
 
-Option | Default | Description
-------- | ----------- | -----------
-Tracking Code | none | A tracking code is a snippet of JavaScript code that tracks the activity of a website user by collecting data and sending it to the analytics module. 
-Space Before `</head>` | none | For the javascript before `</head>`
-Space before `</body>`| none | For the javascript before `</body>`
-Custom CSS | none | Here you can add custom CSS to add your own styles or overwrite default CSS, Wrapped within `<style>` tags.
-Custom JS | none | Here you can add custom javascript code here, Wrapped within `<script>` tags.
+Option | Description
+:--------- | :-----------
+Tracking Code | A tracking code is a snippet of JavaScript code that tracks the activity of a website user by collecting data and sending it to the analytics module. 
+Space Before `</head>` | For the javascript before `</head>`
+Space before `</body>` | For the javascript before `</body>`
+Custom CSS  | Here you can add custom CSS to add your own styles or overwrite default CSS, Wrapped within `<style>` tags.
+Custom JS | Here you can add custom javascript code here, Wrapped within `<script>` tags.
 
 ![customcode](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/custom_code.png)
 
@@ -633,7 +633,7 @@ Copyright is a small section at the bottom of each page. You can Enable or Disab
 
 
 Option | Description
-------- |  -----------
+:--------- | :-----------
 Custom HTML | Here we can enter the text that displays in the copyright bar.
 Module Position | Select a suitable module position where you want to display this feature.
 Feature Load Position | If there are other module(s) published to this module position, you can select to display the content of this feature either below or after the module(s) published to this position.
@@ -645,7 +645,7 @@ Feature Load Position | If there are other module(s) published to this module po
 Here you to add Phone number, Mobile number, Email address, Address and opening hours, also allows to customize the settings where you want to display your Contact Information.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Module Position | Select a suitable module position where you want to display this feature.
 Featured Load position | If your selected module position for feature has also module then it will works. This is specially where you want to show this feature, before module or after module.
 Phone Number | Add phone number here. Leave blank if not required.
@@ -664,7 +664,7 @@ Here you can customize the maintenance mode page when your site is under constru
 `If we enable the development mode than it will take your site offline and show a static coming soon page`
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Logo | Here you can select a logo which will display on your coming soon Page, default template logo will be displayed if not selected. 
 Background Image | You can select a Background image for your coming soon page.
 Title | Here you can Enter the Title for your Coming Soon Page which will be displayed when your site is under construction.
@@ -682,7 +682,7 @@ Background Position |  This property sets the starting position of a background 
 Allows you to customize 404 page for your site
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Show Header | Select If want to show header.
 Background Image | Set a Background Image for 404 Error Page
 Logo | Set a logo for 404 Error Page, default template logo will be used if not selected.
@@ -696,7 +696,7 @@ Call To Action | Enter text to display on Call To Action Button.
 Allows you to upload your browser URL icon. It's recommended to apply a size of 96x96 pixels to the favicon icon
 
 Option  | Description
-------- | -----------
+:--------- | :-----------
 Favicon image | Select an icon for a favicon, also known as a shortcut icon, website icon, tab icon, URL icon, or bookmark icon.
 
 ![favicon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/favicon.png)
@@ -710,7 +710,7 @@ A mega menu is defined as a drop down interface that is triggered by the user ho
 
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Dropdown Alignment | allows you choose align (left/right/centre/Container/Full) dropdown position.
 Subtitle | allows you to set subtitle for your menu item.
 Icon Only | When you want to show only icon for your Menu instead full title you can enable this option.
@@ -723,7 +723,7 @@ Custom CSS Class | allows you to add Custom CSS Class(es) to the menu item.
 ![megamenu](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/mega_menu.png)
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Dropdown Direction | allows you choose align (left/right/centre/full) dropdown position.
 Subtitle | allows you to set subtitle for your menu item.
 Icon Only | When you want to show only icon for your Menu instead full title you can enable this option.
@@ -745,7 +745,7 @@ In this section you can configure Banner options.
 By default, Banner is disabled. Once you enable the Banner, you can customize it's settings, you can set the Banner Title, subtitle, background color or image and more.
 
 Option | Description
-------- | -----------
+:--------- | :-----------
 Enable Banner | This option allows to Enable/Show or Disable/Hide the Banner.
 Banner Title | Set a Title for the Banner, if it is not set, the Menu Title of the menu item will displayed as Banner Title.
 Background color | Here you can set a Background color for the Banner.
@@ -785,7 +785,7 @@ The Asrtroidradio form field type provides radio buttons to select different/mul
 Input values:
 
 Value | Description | Required
-------- | ----------- | -----------
+:--------- | :----------- | :-----------
 type | Field type (must be astroidgroup) and this is mandatory | yes
 name | The name of the field that will be used for storing values in the database | yes
 title | The title of the field that should be displayed in the left navigation & as a heading | yes
@@ -802,7 +802,7 @@ The Astroidmedia form field type provides media option to upload images like bac
 Input values:
 
 Value | Description | Required
-------- | ----------- | -----------
+:--------- | :----------- | :-----------
 type | Field type (must be astroid group) and this is mandatory | yes
 name | The name of the field that will be used for storing values in the database | yes
 title | The title of the field that should be displayed in the left navigation & as a heading | yes
@@ -819,7 +819,7 @@ With Astroidlist form field type we can create a drop down list. It allows the u
 Input values:
 
 Value | Description | Required
-------- | ----------- | -----------
+:--------- | :----------- | :-----------
 type | Field type (must be astroidlist) and this is mandatory | yes
 name | The name of the field that will be used for storing values in the database | yes
 title | The title of the field that should be displayed in the left navigation & as a heading | yes
@@ -837,7 +837,7 @@ The astroidswitch form field provide a switch i.e a checkbox which enable user t
 Input values:
 
 Value | Description | Required
-------- | ----------- | -----------
+:--------- | :----------- | :-----------
 type | Field type (must be astroidswtich) and this is mandatory | yes
 name | The name of the field that will be used for storing values in the database | yes
 title | The title of the field that should be displayed in the left navigation & as a heading | yes
@@ -856,7 +856,7 @@ The Color form field provide a color picker to select the color.
 Input values:
 
 Value | Description | Required
-------- | ----------- | -----------
+:--------- | :----------- | :-----------
 type | Field type (must be color) and this is mandatory | yes
 name | The name of the field that will be used for storing values in the database | yes
 title | The title of the field that should be displayed in the left navigation & as a heading | yes
@@ -873,7 +873,7 @@ For typography h1,h2,h3,h4,h5,h6 & body.
 Input Values:
 
 Name | Default value | Type | Description
-------- | ----------- | -------- |---------
+:--------- | :----------- | :----------- | :-----------
 font-face | Arial | STRING | font-face can be Arial, Times New Roman, Verdana and Trebuchet and other’s can be possible
 alt-font-face | Abel | STRING | If the browser does not support the first font family, it tries the Alternate font family.
 font-color | White | STRING | Font-color can be Hex , RGB or RGBA
@@ -897,7 +897,7 @@ Let the user specify a numeric value which must be no less than a minimum value,
 Input Values:
 
 Name | Description | Required
-------- | ----------- | -------- 
+:--------- | :----------- | :-----------
 min | min attribute specifies the minimum value for the astroidrange | no
 max | min attribute specifies the maximum value for the astroidrange | no
 step | step attribute specifies the size of each movement (an increment or jump between values) of the astroidrange | no
@@ -919,7 +919,7 @@ Astroidcalendar field type let the user select date from the calendar like Count
 Input Values:
 
 Name | Description | Required
-------- | ----------- | -------- 
+:--------- | :----------- | :-----------
 default | Default date to be shown in calendar | no
 
 ### Text form field type
@@ -933,7 +933,7 @@ Elements of type text create basic, single-line inputs. You should use them anyw
 Input Values:
 
 Name | Description | Required
-------- | ----------- | --------  
+:--------- | :----------- | :-----------
 default | To set the default value in the text field | no
 
 ### textarea form field type
@@ -947,7 +947,7 @@ Textarea defines a multi-line text input control. A text area can hold an unlimi
 Input Values:
 
 Name | Description | Required
-------- | ----------- | -------- 
+:--------- | :----------- | :-----------
 filter | Method to recursively filter data for form fields | no
 hint | The text displayed in the html placeholder element | no
 
@@ -965,7 +965,7 @@ With list form field type we can create a drop down list. It allows the user to 
 Input Values:
 
 Name | Description | Required
-------- | ----------- | -------- 
+:--------- | :----------- | :-----------
 default | With default value we can set which value is by default selected in drop down list | no
 astroid-variable | Provide a value for drop down list (astroid list ) | no
 
@@ -988,7 +988,7 @@ AstroidIcon provides you with a list of icons available for the back to top icon
 Input Values:
 
 Name | Description | Default value | Required
-------- | ----------- | -------- | ---------
+:--------- | :----------- | :----------- | :-----------
 default | With default value we can set which value is by default selected in drop down list | fas fa-long-arrow-alt-up | no
 
 `Output`	
@@ -1005,7 +1005,7 @@ The menu form field type provides a drop down list of the available menus from y
 Input Values: 
 
 Value | Description | Required
-------- | ----------- | -----------
+:--------- | :----------- | :----------- | :-----------
 Name | Description | Required
 type | This is mandatory and must be menu | yes
 name | This is the unique name of the field | yes
