@@ -244,6 +244,37 @@ Active Background Color | Set the Background color for the active links.
 ![offcanvas-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/offcanvas_color.png)
 
 ## Layout Manager
+### **_Layout Manager for Dummies_**
+
+3 levels of hierarchy
+
+1. `_sections` _You can have up to 12 columns in a section (This is standard based on bootstrap Grid)._
+2. `___columns` _You can have unlimited elements in a column._
+3. `_____elements`
+
+> Animations, Custom Background options & Responsive settings are available for sections, columns and elements. 
+
+**4 type of elements**  
+Component (Core Joomla, non-repeatable)  
+Messages (Core Joomla, non-repeatable)  
+Banner (Astroid Feature, non-repeatable)  
+Module(s) (Core Joomla, repeatable) 
+
+**Section level settings**  
+Custom classes, ID and layout overrides  
+Custom colours  
+
+**Column level settings**  
+Custom classes & ID  
+Custom colours  
+
+**Element level settings**  
+Custom classes, ID (module position (for module position element only)).  
+> You can move elements within the columns.  
+> You can move columns within the section.  
+> You can move sections within the layout. 
+### **_Layout Manager for Dummies ends here_**
+
 Layout manager provides the ability to build flexible layout from the collection of available elements. A layout consist of sections, grids and  elements that can be easily managed with the built in drag and drop functionality. It allows customization of each section with Design Settings, Responsive Settings, Animation Settings and others.
 
 ![layout](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/Layout.png)
