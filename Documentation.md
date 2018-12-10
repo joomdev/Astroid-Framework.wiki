@@ -711,15 +711,15 @@ Background Position |  This property sets the starting position of a background 
 
 ![miscomingsoon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/coming_soon.png)
 
-### 404 Error
+### Error Page
 
-Allows you to customize 404 page for your site
+Allows you to customize error page for your site
 
 Option | Description
 :--------- | :-----------
 Show Header | Select If want to show the header.
 Background Image | Set a Background Image for 404 Error Page
-Logo | Set a logo for 404 Error Page, default template logo will be used if not selected.
+Logo | Set a logo for Error Page, default template logo will be used if not selected.
 Call To Action | Enter text to display on Call To Action Button.
 404 Page Content | Enter the content of your 404 page.
 
