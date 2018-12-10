@@ -2,6 +2,11 @@
 ![AUR](https://img.shields.io/aur/license/yaourt.svg)
 [![GitHub release](https://img.shields.io/github/release/joomdev/Astroid-Framework.svg)](https://github.com/joomdev/Astroid-Framework/releases)
 
+# Astroid framework 
+Astroid framework is built with simplicity and ease of use in mind. Astroid lets you manage every aspect of your Joomla! website without writing a single line of code which helps you to build Joomla templates easily. Also available in multiple languages.
+
+
+
 # Requirements
 * Joomla: 3.8 +
 * PHP : 5.6+
@@ -11,15 +16,12 @@
 | :---: | :---:	|:---:|:---:|
 | &nbsp;&nbsp;Chrome 64+&nbsp;&nbsp; | &nbsp;&nbsp;Firefox 58+&nbsp;&nbsp; | &nbsp;&nbsp;Edge 14+&nbsp;&nbsp; | &nbsp;&nbsp;Safari 10+ &nbsp;&nbsp; |
 
-# Introduction
-In this tutorial, we will be installing the template using Upload Feature in Joomla Administration Control Panel.
+# Installation
+We will be installing the template using Upload Feature in Joomla Administration Control Panel.
 
 Be sure you have downloaded the template, (*You can get the latest copy at https://github.com/joomdev/Astroid-Framework/releases/latest*) and logged into Joomla Administrator Control Panel.
 
 Navigate to `Extensions >> Manage >> Install`
-
-
-# Installation
 
 In order to Install, click the `browse for file` button and select the download files `astroid_vxxx.zip`, Joomla will automatically start the upload  & continue with the installation after selection of a valid zip file.
 
@@ -521,16 +523,16 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 
 ## Article/Blog
-Article/Blog settings allows you to customize the blog and article layout of website.
+Article/Blog settings allow you to customize the blog and article layout of the website.
 
 ### Basic Settings
 This section allows you to configure the following options.
 
 #### Article type Icons: 
-Article type icons are for further more illustration to show which type of content the particular article (post) have. Tha icon will appear on the top right corner of the article.
+Article type icons are for further more illustration to show which type of content the particular article (post) have. That icon will appear on the top right corner of the article.
 
 ##### Article Type options
-The article type icon can be customize in the Administrator (Back-end) by clicking on the Content menu, in the respective article you will get the following options:
+The article type icon can be customized in the Administrator (Back-end) by clicking on the Content menu, in the respective article you will get the following options:
 
 ###### Article Type
 
@@ -563,7 +565,7 @@ You can easily add a detail review for your single article by giving star rating
 
 ![Review type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_review.png)
 
-###### Qoute:
+###### Quote:
 You can add words from a text or speech written or spoken by another person or author. 
 
 ![Qoute type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_qoute.png)
@@ -573,12 +575,12 @@ Use article badge to indicate a specific post. It will appear on the top left co
 
 
 #### Read Time: 
-Enables this option shows the estimated reading time of article.
+Enables this option shows the estimated reading time of the article.
 
 ### Single Article Options:
 
 #### Author Info: 
-The Author information is displays underneath the article, the author information is updated the in the Author profile in User Tab.
+The Author information is displayed underneath the article, the author information is updated the in the Author profile in User Tab.
 
 ![Authorinfo](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/user.png)
 
@@ -587,7 +589,7 @@ Article rating/review shows the star rating for a single article and allows user
 
 #### Related Posts: 
 Allows you to display a list of related posts underneath the article post. The list is based on the meta keyword of the post which makes them more relevant and more likely to display. 
-The settings also allows to display number of related post you want to display.
+The settings also allow displaying number of the related article you want to display.
 
 #### Social Buttons Type: 
 You can also enable Social Share buttons under each article. You can use AddThis or ShareThis content sharing platform in order to add social buttons. 
@@ -596,7 +598,7 @@ You can also enable Social Share buttons under each article. You can use AddThis
 Customize the button you would like to use on your site. Copy the code and paste in the code editor.
 
 ##### ShareThis: 
-Customize the button you would like to use on your site .Copy the property Id and Paste in the Input field. Under Property Settings page you should see the Property ID.
+Customize the button you would like to use on your site. Copy the property Id and Paste in the Input field. Under the Property Settings page, you should see the Property ID.
 
 #### Open Graph
 Open Graph allows you to identify which elements of your page you want to show when someone share's your page.
@@ -606,14 +608,14 @@ You can even set different OG Title, OG Description and OG Image for each articl
 ![Opengrapgh](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/open_grapgh.png)
 
 #### Comments
-This option allows a comment system on the each article post so that users will be able to leave comments under their own name.
+This option allows a comment system on each article post so that users will be able to leave comments under their own name.
 Choose between the platforms Facebook, Disqus, HyperComments or IntenseDebate.
 
 ![Article/Blog](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_blog.png)
 
 ## Custom Code
 
-Here we can add Custom CSS , Custom Javascript 
+Here we can add Custom CSS, Custom Javascript 
 
 Option | Description
 :--------- | :-----------
@@ -638,7 +640,7 @@ In style we have 2 Options to style our social icons:
    1. Inherit color.
    2. Brand color.
 
-In this section we have in all 21 types of Predefined Social Profiles and also to add Custom social Profile : 
+In this section we have in all 20+ types of Predefined Social Profiles and also to add Custom social Profile : 
   1. Facebook
   2. Messenger
   3. Twitter
@@ -650,13 +652,13 @@ In this section we have in all 21 types of Predefined Social Profiles and also t
   9. Google Plus
   10. GitHub
 
-More..
+More...
     
 ![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/social.png)
 
 ## Miscellaneous
 
-In this section, you can add footer copyright bar, contact Information, customize coming soon and 404 page, set favicon for your site and can also define the responsive breakpoints for your site.
+In this section, you can add footer copyright bar, contact Information, customize coming soon and 404 page and set a favicon for your site.
 
 ### Copyright
 
@@ -673,18 +675,18 @@ Feature Load Position | If there are other module(s) published to this module po
 
 ### Contact Information
 
-Here you to add Phone number, Mobile number, Email address, Address and opening hours, also allows to customize the settings where you want to display your Contact Information.
+Here you can add the phone number, Mobile number, Email address, Address and opening hours, also allows customizing the settings where you want to display your Contact Information.
 
 Option | Description
 :--------- | :-----------
 Module Position | Select a suitable module position where you want to display this feature.
-Featured Load position | If your selected module position for feature has also module then it will works. This is specially where you want to show this feature, before module or after module.
+Featured Load position | If your selected module position for the feature has also module then it will work. This is especially where you want to show this feature, before module or after module.
 Phone Number | Add phone number here. Leave blank if not required.
 Mobile Number | Add mobile number here. Leave blank if not required.
 Email | Add email address here. Leave blank if not required.
 Open Hours | Add Opening hour here. Leave blank if not required.
 Address | Add your address here. Leave blank if not required.
-Display | Here you can choose to get the information (Phone number ,mobile number, Email, Open hours and Address) displays with Text or Icons.
+Display | Here you can choose to get the information (Phone number, mobile number, Email, Open hours and Address) displays with Text or Icons.
 
 ![miscontact](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/contact_information.png)
 
@@ -692,7 +694,7 @@ Display | Here you can choose to get the information (Phone number ,mobile numbe
 
 Here you can customize the maintenance mode page when your site is under construction/maintenance.
 
-`If we enable the development mode than it will take your site offline and show a static coming soon page`
+`If we enable the development mode then it will take your site offline and show a static coming soon page`
 
 Option | Description
 :--------- | :-----------
@@ -701,7 +703,7 @@ Background Image | You can select a Background image for your coming soon page.
 Title | Here you can Enter the Title for your Coming Soon Page which will be displayed when your site is under construction.
 Countdown Date | Here you can set a date for countdown exactly when your site is going to be live.
 Social Icon | Icons will appear those which are configured in social section
-Content | Enter description for your coming soon page.
+Content | Enter the description for your coming soon page.
 Background Repeat |  Set if/how a background image will be repeated.
 Background Size |  This property specifies the size of the background images.
 Background Position |  This property sets the starting position of a background image.
@@ -714,7 +716,7 @@ Allows you to customize 404 page for your site
 
 Option | Description
 :--------- | :-----------
-Show Header | Select If want to show header.
+Show Header | Select If want to show the header.
 Background Image | Set a Background Image for 404 Error Page
 Logo | Set a logo for 404 Error Page, default template logo will be used if not selected.
 Call To Action | Enter text to display on Call To Action Button.
@@ -733,57 +735,57 @@ Favicon image | Select an icon for a favicon, also known as a shortcut icon, web
 ![favicon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/favicon.png)
 
 ## Astroid Mega Menu
-A mega menu is defined as a drop down interface that is triggered by the user hovering over a link or defined area. This dropdown usually shows all options in one main, mega-panel and oftentimes groups related topics into categories. In this section you can configure menu options.
+A mega menu is defined as a drop-down interface that is triggered by the user hovering over a link or defined area. This dropdown usually shows all options in one main, mega-panel and oftentimes groups related topics into categories. In this section, you can configure menu options.
 
-### Mega Menu : Enable/disable Mega Menu option.
+### Mega Menu : Enable/Disable Mega Menu option.
 
-* By default Mega Menu option is disable, you can set icon, subtitle, custom class, width and dropdown Alignment for your dropdown menu.
+* By default Mega Menu option is disabled, you can set icon, subtitle, custom class, width and dropdown Alignment for your drop-down menu.
 
 
 Option | Description
 :--------- | :-----------
 Dropdown Alignment | allows you choose align (left/right/centre/Container/Full) dropdown position.
 Subtitle | allows you to set subtitle for your menu item.
-Icon Only | When you want to show only icon for your Menu instead full title you can enable this option.
-Icon | You can set icon for your Menu Items. 
+Icon Only | When you want to show the only icon for your Menu instead full title you can enable this option.
+Icon | You can set an icon for your Menu Items. 
 Width | You can set total width in pixel for submenu area.
 Custom CSS Class | allows you to add Custom CSS Class(es) to the menu item.
 
-* By enabling Mega Menu you can easily create and customize Mega Menu with sub menu items and modules, offers you different layouts with drag and drop menu building system. Each menu item contains Astroid Menu Options which provides ability to add rows, columns, links and more to a mega menu.
+* By enabling Mega Menu you can easily create and customize Mega Menu with submenu items and modules, offers you different layouts with drag and drop menu building system. Each menu item contains Astroid Menu Options which provides the ability to add rows, columns, links and more to a mega menu.
 
 ![megamenu](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/mega_menu.png)
 
 Option | Description
 :--------- | :-----------
-Dropdown Direction | allows you choose align (left/right/centre/full) dropdown position.
+Dropdown Allignment | allows you choose align (left/right/centre/full) dropdown position.
 Subtitle | allows you to set subtitle for your menu item.
 Icon Only | When you want to show only icon for your Menu instead full title you can enable this option.
-Icon | You can set icon for your Menu Items. 
+Icon | You can set an icon for your Menu Items. 
 Mega menu Width | You can set total width in pixel for mega menu area.
 Custom CSS Class | allows you to add Custom CSS Class(es) to the menu item.
 
-* You can add rows by clicking the Add row button that appears in bottom-center , Upon clicking the Add Row button a pop-up will appear showing predefined 12 column grid Layout from here you can select the Menu layout.
+* You can add rows by clicking the Add row button that appears in bottom-centre, Upon clicking the Add Row button a pop-up will appear showing predefined 12 column grid Layout from here you can select the Menu layout.
 
-* After selecting the menu layout an Add icon button will appear in center, you should be able to see submenu items and modules by clicking on that icon. You can select existing module(s) and submenu items for your column.
+* After selecting the menu layout an Add icon button will appear in centre, you should be able to see submenu items and modules by clicking on that icon. You can select an existing module(s) and submenu items for your column.
 
 * Using drag and drop function, you can easily arrange columns, move elements or modules into another position, from one column into another.
 
 ## Astroid Banner
 Banner is either a graphic image that announces the name or identity of a site and often is spread across the width of the Web page or is an advertising image.
 
-In this section you can configure Banner options.
+In this section, you can configure Banner options.
 
-By default, Banner is disabled. Once you enable the Banner, you can customize it's settings, you can set the Banner Title, subtitle, background color or image and more.
+By default, Banner is disabled. Once you enable the Banner, you can customize its settings, you can set the Banner Title, subtitle, background color or image and more.
 
 Option | Description
 :--------- | :-----------
 Enable Banner | This option allows to Enable/Show or Disable/Hide the Banner.
-Banner Title | Set a Title for the Banner, if it is not set, the Menu Title of the menu item will displayed as Banner Title.
+Banner Title | Set a Title for the Banner, if it is not set, the Menu Title of the menu item will be displayed as Banner Title.
 Background color | Here you can set a Background color for the Banner.
-Background Image | Here you can set  a Background Image for the Banner.
-Banner Title Tag | Select the title tag from the dropdown option for the Banner.
-Banner Class | You can specify class name for certain tasks for the Banner.
-Banner Layout | You can set Banner Layout as Container or Container Fluid, The container provides a responsive fixed width container. The Container fluid provides a full width container, spanning the entire width of the viewport.
+Background Image | Here you can set a Background Image for the Banner.
+Banner Title Tag | Select the title tag from the drop-down option for the Banner.
+Banner Class | You can specify a class name for certain tasks for the Banner.
+Banner Layout | You can set Banner Layout as Container or Container Fluid, The container provides a responsive fixed width container. The Container fluid provides a full-width container, spanning the entire width of the viewport.
 
 `NOTE: In order to make this feature work you have to publish the Banner element using the layout manager.`
 In Layout Manager Add a Section where you want to show your banner and select a Banner Element in it.
