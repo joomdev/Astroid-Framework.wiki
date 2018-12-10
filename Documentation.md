@@ -1036,7 +1036,7 @@ The menu form field type provides a drop down list of the available menus from y
 Input Values: 
 
 Value | Description | Required
-:--------- | :----------- | :----------- | :-----------
+:--------- | :----------- | :-----------
 Name | Description | Required
 type | This is mandatory and must be menu | yes
 name | This is the unique name of the field | yes
@@ -1265,5 +1265,3 @@ Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 ## v1.0.0: 28-June-2018
 
 * Initial Release
-
-
