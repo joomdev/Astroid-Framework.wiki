@@ -253,6 +253,11 @@ Active Background Color | Set the Background color for the active links.
 2. `___columns` _You can have unlimited elements in a column._
 3. `_____elements`
 
+> Animations, Custom Background options & Responsive settings are available for sections, columns and elements. 
+
+> You can move elements within the columns.  
+> You can move columns within the section.  
+> You can move sections within the layout. 
 
 1. **Section level settings**  
 Custom classes, ID and layout overrides  
@@ -264,13 +269,6 @@ Custom colours
 
 3. **Element level settings**  
 Custom classes, ID (module position (for module position element only)).  
-
-> Animations, Custom Background options & Responsive settings are available for sections, columns and elements. 
-
-> You can move elements within the columns.  
-> You can move columns within the section.  
-> You can move sections within the layout. 
-
 
 **4 type of elements**  
 1. Component (Core Joomla, non-repeatable)  
