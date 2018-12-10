@@ -6,7 +6,6 @@
 Astroid framework is built with simplicity and ease of use in mind. Astroid lets you manage every aspect of your Joomla! website without writing a single line of code which helps you to build Joomla templates easily. Also available in multiple languages.
 
 
-
 # Requirements
 * Joomla: 3.8 +
 * PHP : 5.6+
@@ -254,27 +253,31 @@ Active Background Color | Set the Background color for the active links.
 2. `___columns` _You can have unlimited elements in a column._
 3. `_____elements`
 
-> Animations, Custom Background options & Responsive settings are available for sections, columns and elements. 
 
-**4 type of elements**  
-Component (Core Joomla, non-repeatable)  
-Messages (Core Joomla, non-repeatable)  
-Banner (Astroid Feature, non-repeatable)  
-Module(s) (Core Joomla, repeatable) 
-
-**Section level settings**  
+1. **Section level settings**  
 Custom classes, ID and layout overrides  
 Custom colours  
 
-**Column level settings**  
+2. **Column level settings**  
 Custom classes & ID  
 Custom colours  
 
-**Element level settings**  
+3. **Element level settings**  
 Custom classes, ID (module position (for module position element only)).  
+
+> Animations, Custom Background options & Responsive settings are available for sections, columns and elements. 
+
 > You can move elements within the columns.  
 > You can move columns within the section.  
 > You can move sections within the layout. 
+
+
+**4 type of elements**  
+1. Component (Core Joomla, non-repeatable)  
+2. Messages (Core Joomla, non-repeatable)  
+3. Banner (Astroid Feature, non-repeatable)  
+4. Module(s) (Core Joomla, repeatable) 
+
 ### **_Layout Manager for Dummies ends here_**
 
 Layout manager provides the ability to build flexible layout from the collection of available elements. A layout consist of sections, grids and  elements that can be easily managed with the built in drag and drop functionality. It allows customization of each section with Design Settings, Responsive Settings, Animation Settings and others.
