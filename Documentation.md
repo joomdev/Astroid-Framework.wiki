@@ -127,6 +127,8 @@ You can select from the dropdown list which Joomla! menu you’d like to publish
 ### Mobile Menu
 You can select from the dropdown list which Joomla! menu you’d like to publish as your mobile menu.
 
+![header](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/header.gif)
+
 ![Header settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_settings.png)
 
 ### Logo Options
@@ -153,7 +155,7 @@ Sticky Header on Desktop  | You can select whether you need the header to be sti
 Sticky Header on Tablets  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in Tablet view.
 Sticky Header on Mobile  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in mobile view.
 
-![header](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/header.gif)
+
 ![Header logo settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_logo_settings.png)
 
 ### OffCanvas Menu
@@ -169,13 +171,14 @@ Off canvas Animation | You can select the animation that will be used for openin
 
 ### Animation
 Here you can customize the dropdown animation for both the mega menu as well as for dropdown menu. You can control the speed of an animation by setting a value with the range indicator in a horizontal fashion and also ease in and ease out the animation.
-![animation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/animation.gif)
 
 Option | Description
 :--------- | :-----------
  Animation| You can select whether you want animation as fade or slide can also select none if you don't want animation.
 Animation speed | Set a value by moving an indicator in a horizontal fashion.
-Easing  | You can select the animation from dropdown list.
+Easing  | You can select the animation from the dropdown list.
+
+![animation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/animation.gif)
 
 ![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_animation_settings.png)
 
