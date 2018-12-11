@@ -52,6 +52,8 @@ Color  | Here you can set the color of the animated element of a preloader.
 Background  | Here you can select the preloader background color which is to be displayed as a background for the preloader.
 Size  | This option allow you to set the size of the preloader.
 
+![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/preloader.gif)
+
 ![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader.png)
 
 ![preloader style icon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader_style_icon.png)
@@ -75,6 +77,8 @@ Shape  | You can select Back to top Icon shape i.e. `Circle`, `Round` and `Squar
 ### Back To Top Button On Mobile
 By Default the Back to Top Button will be enabled on mobile, disable the button if you don’t want this feature in mobile view.
 
+![Backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/backtotop.gif)
+
 ![backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/back_to_top.png)
 Back To Top button is rendered from the following file, learn more about astroid overrides [here](#frontend-folder-overrides).
 ```html
@@ -92,7 +96,7 @@ Background Size  | Adjust the background image displaying. You can select one of
 Background Position  | Choose the position for the background image from the Dropdown list.
 Background Attachment | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it` *(Select fixed if you want have parallax scrolling effect)*
 
-
+![layoutsettings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/layoutsettings.gif)
 ![Layoutsetting2](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_settings.png)
 
 ## Header
@@ -149,6 +153,7 @@ Sticky Header on Desktop  | You can select whether you need the header to be sti
 Sticky Header on Tablets  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in Tablet view.
 Sticky Header on Mobile  | You can select whether you need the header to be sticky at all times , sticky on scroll up or to be static (not visible on scroll) in mobile view.
 
+![header](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/header.gif)
 ![Header logo settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_logo_settings.png)
 
 ### OffCanvas Menu
@@ -164,6 +169,7 @@ Off canvas Animation | You can select the animation that will be used for openin
 
 ### Animation
 Here you can customize the dropdown animation for both the mega menu as well as for dropdown menu. You can control the speed of an animation by setting a value with the range indicator in a horizontal fashion and also ease in and ease out the animation.
+![animation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/animation.gif)
 
 Option | Description
 :--------- | :-----------
@@ -373,7 +379,7 @@ Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
 Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
-
+![typography](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/typography.gif)
 ![bodytypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/body_typography.png)
 
 
@@ -654,7 +660,8 @@ In this section we have in all 20+ types of Predefined Social Profiles and also 
   10. GitHub
 
 More...
-    
+
+![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/social.gif)   
 ![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/social.png)
 
 ## Miscellaneous
@@ -689,6 +696,7 @@ Open Hours | Add Opening hour here. Leave blank if not required.
 Address | Add your address here. Leave blank if not required.
 Display | Here you can choose to get the information (Phone number, mobile number, Email, Open hours and Address) displays with Text or Icons.
 
+![contactinformation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/contactinformation.gif)
 ![miscontact](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/contact_information.png)
 
 ### Coming Soon
