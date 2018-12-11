@@ -16,7 +16,7 @@ Astroid framework is built with simplicity and ease of use in mind. Astroid lets
 | &nbsp;&nbsp;Chrome 64+&nbsp;&nbsp; | &nbsp;&nbsp;Firefox 58+&nbsp;&nbsp; | &nbsp;&nbsp;Edge 14+&nbsp;&nbsp; | &nbsp;&nbsp;Safari 10+ &nbsp;&nbsp; |
 
 # Installation
-We will be installing the template using Upload Feature in Joomla Administration Control Panel.
+We will be installing the template using Upload Feature in the Joomla Administration Control Panel.
 
 Be sure you have downloaded the template, (*You can get the latest copy at https://github.com/joomdev/Astroid-Framework/releases/latest*) and logged into Joomla Administrator Control Panel.
 
@@ -24,7 +24,7 @@ Navigate to `Extensions >> Manage >> Install`
 
 In order to Install, click the `browse for file` button and select the download files `astroid_vxxx.zip`, Joomla will automatically start the upload  & continue with the installation after selection of a valid zip file.
 
-After installation, you will be notified with a success notification as following screen.
+After installation, you will be notified with a success notification like the following screen.
 
 ![Installation Successfull](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/sucess_installation.png)
 
@@ -33,9 +33,9 @@ After installation, you will be notified with a success notification as followin
 You can now navigate to `Extensions >> Templates >> Styles` and set Astroid as your default template by clicking the (star) icon next to the template.
 ![Set Astroid as your Default template](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/set_default.png)
 # Template Options
-Template options are divided in multiple sections and then sub sections under them. You can see the sections on the left side of the screen and we will go through all the sections one by one.
+Template options are divided into multiple sections and then subsections under them. You can see the sections on the left side of the screen and we will go through all the sections one by one.
 ## Basic
-Under the Basic section you have the following settings
+Under the Basic section, you have the following settings
 #### Preloader
 #### Back to Top
 #### Layout Settings
@@ -50,7 +50,7 @@ Option  | Description
 Animation  | Here you can select the animation for the preloader from the list.
 Color  | Here you can set the color of the animated element of a preloader.
 Background  | Here you can select the preloader background color which is to be displayed as a background for the preloader.
-Size  | This option allow you to set the size of the preloader.
+Size  | This option allows you to set the size of the preloader.
 
 ![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/preloader.gif)
 
@@ -69,7 +69,7 @@ The "Back to top" button allows you to scroll smoothly to the top of the page wi
 Option  | Description
 :--------- | :-----------
 Icon | Here you can select the icon style for your Back to top Button from the dropdown list.
-Icon Size  | You can easily set the size of the icon in pixel to it’s is maximum value by moving an indicator in a horizontal fashion.
+Icon Size  | You can easily set the size of the icon in a pixel to it’s is maximum value by moving an indicator in a horizontal fashion.
 Color  | Here you can set the icon color for back to top button.
 Background  | You can set the background color for back to top button.
 Shape  | You can select Back to top Icon shape i.e. `Circle`, `Round` and `Square`
