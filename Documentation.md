@@ -56,9 +56,9 @@ Size  | This option allows you to set the size of the preloader.
 ![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader.png)
 
 ***
-![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/preloader.gif)
-
 ![preloader style icon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader_style_icon.png)
+***
+![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/preloader.gif)
 
 Preloader is rendered from the following file, learn more about astroid overrides [here](#frontend-folder-overrides).
 ```html
