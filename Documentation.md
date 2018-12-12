@@ -595,7 +595,7 @@ The Author information is displayed underneath the article, the author informati
 ![Authorinfo](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/user.png)
 
 #### Article Rating: 
-Article rating/review shows the star rating for a single article and allows  a user to give a star rating.
+Article rating/review shows the star rating for a single article and allows a user to give a star rating.
 
 #### Related Posts: 
 Allows you to display a list of related posts underneath the article post. The list is based on the meta keyword of the post which makes them more relevant and more likely to display. 
@@ -605,10 +605,28 @@ The settings also allow displaying number of the related article you want to dis
 You can also enable Social Share buttons under each article. You can use AddThis or ShareThis content sharing platform in order to add social buttons. 
 
 ##### AddThis: 
-Customize the button you would like to use on your site. Copy the code and paste in the code editor.
+AddThis provides an HTML and Javascript code that displays sharing tools on on your site. Customize the Share button you would like to use.
+
+**How to Configure AddThis**
+
+1. Create an account to [AddThis](https://www.addthis.com/login?next=/dashboard).
+2. Implement/customize Share Buttons.
+3. Click on Activate Tool button to start to build the code.
+4. AddThis will generate a code snippet for you.
+6. Copy the code and paste in the code editor.
+
 
 ##### ShareThis: 
-Customize the button you would like to use on your site. Copy the property Id and Paste in the Input field. Under the Property Settings page, you should see the Property ID.
+ShareThis button allows you to share content on your site. Customize the button you would like to use on your site. Copy the property Id and Paste in the Input field. Under the Property Settings page, you would see the Property ID.
+
+**How to Configure ShareThis**
+
+1. Register to ShareThis.
+2. Navigate to the Share Buttons > Inline Share Buttons tab on the left sidebar.
+3. Customize your share buttons accordingly.
+4. Get the property ID from the Property Settings page from the lower part of the left sidebar.
+5. Paste in the property ID in the ShareThis field
+
 
 #### Open Graph
 Open Graph allows you to identify which elements of your page you want to show when someone share's your page.
