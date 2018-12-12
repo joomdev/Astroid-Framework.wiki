@@ -609,7 +609,7 @@ AddThis provides an HTML and Javascript code that displays sharing tools on your
 
 **How to Configure AddThis**
 
-1. Create an account to [AddThis](https://www.addthis.com/login?next=/dashboard).
+1. Create an account to [AddThis](https://www.addthis.com/login?next=/dashboard/).
 2. Implement/customize Share Buttons.
 3. Click on Activate Tool button to start to build the code.
 4. AddThis will generate a code snippet for you.
