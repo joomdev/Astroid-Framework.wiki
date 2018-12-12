@@ -100,8 +100,9 @@ Background Size  | Adjust the background image displaying. You can select one of
 Background Position  | Choose the position for the background image from the Dropdown list.
 Background Attachment | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it` *(Select fixed if you want have parallax scrolling effect)*
 
-![layoutsettings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/layoutsettings.gif)
 ![Layoutsetting2](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/layout_settings.png)
+***
+![layoutsettings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/layoutsettings.gif)
 
 ## Header
 The header section contains your logo, mega menu, module menu & off canvas menu. Disabling the header would disable all these elements.
