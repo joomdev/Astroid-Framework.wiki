@@ -594,8 +594,6 @@ Use article badge to indicate a specific post. It will appear on the top left co
 #### Read Time: 
 Enables this option shows the estimated reading time of the article.
 
-[![Read Time](https://www.youtube.com/watch?v=kK3wNypW-mY/0.jpg)](https://www.youtube.com/watch?v=kK3wNypW-mY)
-
 ### Single Article Options:
 
 #### Author Info: 
