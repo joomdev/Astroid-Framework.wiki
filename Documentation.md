@@ -163,9 +163,9 @@ Here you can customize Off-Canvas style for your site. This is how an off-canvas
 
 Option | Description
 :--------- | :-----------
-Toggle Visibility  | You can select whether you need offcanvas enabled on desktop or mobile only or you can have it displayed at all time.
-Panel Width | You can set the width of the offcanvas navbar (in pixels), default is 240px.
-Off canvas Animation | You can select the animation that will be used for opening the offcanvas bar.
+Toggle Visibility  | You can select whether you need off-canvas enabled on desktop or mobile only or you can have it displayed at all time.
+Panel Width | You can set the width of the off-canvas navbar (in pixels), the default is 240px.
+Off-canvas Animation | You can select the animation that will be used for opening the off-canvas bar.
 
 ![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_offcanvas_settings.png)
 
@@ -208,7 +208,7 @@ Background Color | Allows you to set the default Background color for the Header
 Text Color | Set the Text color for the Header section.
 Logo Text Color  | Set color for your text logo.
 Logo Tag Line Color | Set color for Tag Line in your text logo.
-Backgroud Color for sticky header | Set background color of the Sticky Header.
+Background Color for sticky header | Set background color of the Sticky Header.
 
 ![header-color](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_color.png)
 
@@ -287,7 +287,7 @@ Custom classes, ID (module position (for module position element only)).
 
 ### **_Layout Manager for Dummies ends here_**
 
-Layout manager provides the ability to build flexible layout from the collection of available elements. A layout consist of sections, grids and  elements that can be easily managed with the built in drag and drop functionality. It allows customization of each section with Design Settings, Responsive Settings, Animation Settings and others.
+Layout manager provides the ability to build a flexible layout from the collection of available elements. A layout consists of sections, grids and elements that can be easily managed with the built-in drag and drop functionality. It allows customization of each section with Design Settings, Responsive Settings, Animation Settings and others.
 
 ![layout](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/Layout.png)
 
@@ -299,18 +299,18 @@ Layout manager provides the ability to build flexible layout from the collection
 * Sections, rows and elements can be added, edited, copied and deleted directly in the layout manager.
 
 ### Managing Layout  
-In the layout particular section can be edited, drag drop, copy, new section can be added and new row with in the section can also be added. Also we can edit, delete and copy particular column.
+In the layout particular section can be edited, drag-drop, copy, a new section can be added and new row within the section can also be added. Also, we can edit, delete and copy particular column.
 
-* Drag and Drop: Click on Drag icon to Drag and Drop  rows/columns to arrange your layout.
+* Drag and Drop: Click on Drag icon to Drag and Drop rows/columns to arrange your layout.
 * Edit: Click the pencil icon to edit sections and rows. 
 * Copy: Click the copy icon to duplicate a section, row or element.
 * Delete: Click the delete icon to delete a section, row or element.
-* New row: Click on New row to add new row.
-* New Section: Click on New section to add new section below to the targeted section.
+* New row: Click on New row to add a new row.
+* New Section: Click on New section to add a new section below to the targeted section.
 
 
 ### Element
-New elements can be created by clicking the Add icon that appears in bottom-center when hovering the element.
+New elements can be created by clicking the Add icon that appears in bottom-centre when hovering the element.
 
 Following are the elements within this section:
 * Module Position
@@ -318,11 +318,11 @@ Following are the elements within this section:
 * Messages
 * Banner
 
-`If we already added component area and messages before than we are not able to add them again`<br />
+`If we already added component area and messages before then we are not able to add them again`<br />
 `Add messages element to display errors, warnings and notices, if you won't add it you won't be able to see the notifications messages.`
 
 ### Section
-We can add new section by clicking on the add new section option given with in the row level options or we can also add new section by clicking on add section button.
+We can add a new section by clicking on the add new section option given within the row level options or we can also add a new section by clicking on add section button.
 
 
 ### Edit Options of Element and Section
@@ -343,7 +343,7 @@ Background Color | Set the Background color for the particular column
 Background Image | Set the Background image for the particular column
 Select Background Repeat | Set the Background image of the particular column
 Select a background Size | Adjust the background image displaying. You can select one of the following values: `cover`, `contain` and `inherit`
-Select a Background Attachment | Set the background image attachment style: `Scroll – background image scrolls with the content` , `Fixed – the background image is fixed and content scrolls over it`
+Select a Background Attachment | Set the background image attachment style: `Scroll – background image scrolls with the content`, `Fixed – the background image is fixed and content scrolls over it`
 Select a Background Position | Choose the position for the background image from the Dropdown list.
 Background Video  | Set the background video for the particular column
 
@@ -351,7 +351,7 @@ Background Video  | Set the background video for the particular column
 
 * **Animation Settings:** Here you will get different animation options which make possible to animate particular column, section and element. You can define animation delay time which will specify a delay for the start of an animation.
 
-* **Responsive settings:** This allows you to control visibility of the columns. You can use breakpoints to define differing content layouts based on device width, you can set the column size to the content layout to ensure that your layout is responsive. And also you can hide components for specific device layouts.
+* **Responsive settings:** This allows you to control the visibility of the columns. You can use breakpoints to define different content layouts based on device width, you can set the column size to the content layout to ensure that your layout is responsive. And also you can hide components for specific device layouts.
 
 Following are the options for ResponsiveSettings:
 
@@ -374,9 +374,9 @@ It allows you to adjust typography settings for the Body on the site. If default
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -387,13 +387,13 @@ Text Transform | Set the font transformation, if needed (uppercase, capitalize a
 
 
 ### Menu Typography
-This section allows to adjust typography settings for the Menu. If inherit selected then property will inherit its value from body typography properties.
+This section allows adjusting typography settings for the Menu. If inherit selected then the property will inherit its value from body typography properties.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -404,13 +404,13 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 
 ### SubMenu Typography
-This section allows to adjust typography settings for the SubMenu. If inherit selected then property will inherit its value from body typography properties. 
+This section allows adjusting typography settings for the SubMenu. If inherit selected then the property will inherit its value from body typography properties. 
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing |Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -421,19 +421,19 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 
 ### Headings (H1-H6) Typography
-This section allows to adjust typography settings for the headings(H1-H6) used on the site. If inherit selected then property will inherit its value from body typography properties. 
+This section allows adjusting typography settings for the headings(H1-H6) used on the site. If inherit selected then the property will inherit its value from body typography properties. 
 
 `Here we can set different typography for different types of headings from H1 to H6`
 
 * **H1 Typography**
 
-This section control the typography for all H1 headings.
+This section controls the typography for all H1 headings.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -445,13 +445,13 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 * **H2 Typography**
 
-This section control the typography for all H2 headings.
+This section controls the typography for all H2 headings.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height| line-height property specifies the height of a line.
@@ -463,13 +463,13 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 * **H3 Typography**
 
-This section control the typography for all H3 headings.
+This section controls the typography for all H3 headings.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -480,13 +480,13 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 * **H4 Typography**
 
-This section control the typography for all H4 headings.
+This section controls the typography for all H4 headings.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -498,13 +498,13 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 * **H5 Typography**
 
-This section control the typography for all H5 headings.
+This section controls the typography for all H5 headings.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family | If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing | Set the needed distance between letters.
 Line Height |line-height property specifies the height of a line.
@@ -516,13 +516,13 @@ Font-Color | set the color of the text. The color is specified by: `color name -
 
 * **H6 Typography**
 
-This section control the typography for all H6 headings.
+This section controls the typography for all H6 headings.
 
 Option | Description
 :--------- | :-----------
-Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to whole Body of your website
+Font Family | Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 Alt Font Family |If the browser does not support the first font family, it tries the Alternate font family.
-Font Weight | Select the font weight from the list, it will define how bold your text are.
+Font Weight | Select the font weight from the list, it will define how bold your text is.
 Font Size | Set the font size you need to use in the text element.
 Letter Spacing |Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
@@ -566,12 +566,12 @@ For Gallery Type article you need to upload a Gallery Image and define a title a
 You can Choose from SoundCloud or Spotify.
 To get an embed code for your track or playlist, click the 'Share' button below the waveform and an overlay will appear. Click on the embed tab to view what options you have to embed your player. Copy-paste the embed code in the code editor.
 
-For Spotify : To retrieve a Spotify song URL, on the web player click on the three dots on a song and choose copy song Link and then copy and paste it in the Spotify field.
+For Spotify: To retrieve a Spotify song URL, on the web player click on the three dots on a song and choose copy song Link and then copy and paste it in the Spotify field.
 
 ![Audio type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_audio.png)
 
 ###### Review:
-You can easily add a detail review for your single article by giving star rating followed by detail description.
+You can easily add a detailed review for your single article by giving star rating followed by detail description.
 
 ![Review type](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/article_review.png)
 
@@ -595,7 +595,7 @@ The Author information is displayed underneath the article, the author informati
 ![Authorinfo](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/user.png)
 
 #### Article Rating: 
-Article rating/review shows the star rating for a single article and allows user to give a star rating.
+Article rating/review shows the star rating for a single article and allows  a user to give a star rating.
 
 #### Related Posts: 
 Allows you to display a list of related posts underneath the article post. The list is based on the meta keyword of the post which makes them more relevant and more likely to display. 
@@ -642,9 +642,9 @@ Custom JS | Here you can add custom javascript code here, Wrapped within `<scrip
 This section allows you to display your social profiles on your site.
 
 In this section we have : 
-* **Module Position :** Select a suitable module position where you want to display this feature.
-* **Social Load Position :** If there are other module(s) published to this module position, you can select weather the content of this feature should be displayed below the or after the module(s) published to this position.
-* **Style :** Choose the style how you want to show Social profile on your site , default value is Inherit color.
+* **Module Position:** Select a suitable module position where you want to display this feature.
+* **Social Load Position:** If there are other module(s) published to this module position, you can select whether the content of this feature should be displayed below the or after the module(s) published to this position.
+* ** Style:** Choose the style how you want to show Social profile on your site, the default value is Inherit color.
 
 In style we have 2 Options to style our social icons:
    1. Inherit color.
@@ -778,7 +778,7 @@ Custom CSS Class | allows you to add Custom CSS Class(es) to the menu item.
 
 * You can add rows by clicking the Add row button that appears in bottom-centre, Upon clicking the Add Row button a pop-up will appear showing predefined 12 column grid Layout from here you can select the Menu layout.
 
-* After selecting the menu layout an Add icon button will appear in centre, you should be able to see submenu items and modules by clicking on that icon. You can select an existing module(s) and submenu items for your column.
+* After selecting the menu layout an Add icon button will appear in the centre, you should be able to see submenu items and modules by clicking on that icon. You can select an existing module(s) and submenu items for your column.
 
 * Using drag and drop function, you can easily arrange columns, move elements or modules into another position, from one column into another.
 
@@ -854,7 +854,7 @@ title | The title of the field that should be displayed in the left navigation &
 description | The description that will be displayed under the title (heading) | no
 
 ### astroidlist form field type
-With Astroidlist form field type we can create a drop down list. It allows the user to choose one value from a list.
+With Astroidlist form field type, we can create a drop-down list. It allows the user to choose one value from a list.
 
 `Example`
 
@@ -869,10 +869,10 @@ type | Field type (must be astroidlist) and this is mandatory | yes
 name | The name of the field that will be used for storing values in the database | yes
 title | The title of the field that should be displayed in the left navigation & as a heading | yes
 description | The description that will be displayed under the title (heading) | no
-astroid-variable | Provided a value for drop down list (astroid list ). | yes
+astroid-variable | Provided a value for drop-down list (astroid list ). | yes
 
 ### astroidswitch form field type
-The astroidswitch form field provide a switch i.e a checkbox which enable user to make choice (binary choice) , a choice between one of two possible mutually exclusive options
+The astroidswitch form field provide a switch i.e a checkbox which enables a user to make choice (binary choice), a choice between one of two possible mutually exclusive options
 
 `Example`
 
@@ -890,7 +890,7 @@ description | The description that will be displayed under the title (heading) |
 checked | This is the default value false == 0 and true == 1. Checked=”true” means astroidswitch is checked and checked=”false” means astroidswitch is not checked | no
 
 ### Color form field type 
-The Color form field provide a color picker to select the color.
+The Color form field provides a color picker to select the color.
 
 `Example`
 
@@ -921,14 +921,14 @@ Name | Default value | Type | Description
 :--------- | :----------- | :----------- | :-----------
 font-face | Arial | STRING | font-face can be Arial, Times New Roman, Verdana and Trebuchet and other’s can be possible
 alt-font-face | Abel | STRING | If the browser does not support the first font family, it tries the Alternate font family.
-font-color | White | STRING | Font-color can be Hex , RGB or RGBA
+font-color | White | STRING | Font-color can be Hex, RGB or RGBA
 font-size | 1 | INT | font-size property sets the size of a font
 font-unit | em | STRING | font-unit can be px , em pt , ex etc
 letter-spacing | 0 | INT | letter-spacing property increases or decreases the space between characters in a text.
 line-height | 1 | INT | line-height property specifies the height of a line
-font-style | None | STRING | font-style can be  italic , oblique and many more
-font-weight | 400 | INT | font-weight property sets how thick or thin characters in text should be displayed. Font-weight can be normal , bold , bolder etc.
-text-transform | none | STRING | text-transform can be none , capitalize , uppercase , lowercase , initial , inherit.
+font-style | None | STRING | font-style can be italic, oblique and many more
+font-weight | 400 | INT | font-weight property sets how thick or thin characters in text should be displayed. Font-weight can be normal, bold, bolder etc.
+text-transform | none | STRING | text-transform can be none, capitalize, uppercase, lowercase, initial, inherit.
 color-picker | true | STRING | Provides color picker popup. (You can send in false in order to turn off the color picker)
 
 ### astroidrange form field type
@@ -997,7 +997,7 @@ filter | Method to recursively filter data for form fields | no
 hint | The text displayed in the html placeholder element | no
 
 ### List form field type
-With list form field type we can create a drop down list. It allows the user to choose one value from a list.
+With list form field type we can create a drop-down list. It allows the user to choose one value from a list.
 
 `Example`
 
@@ -1079,11 +1079,11 @@ You can use the Custom CSS to customize the appearance.
 
 
 ## Frontend Folder Overrides
-By default in astroid framework, majority of the HTML rendered can be edited via the /frontend/ folder in your template. However, updating astroid to newer version would overwrite your modifications with that or core astroid files.
+By default in the astroid framework, the majority of the HTML rendered can be edited via the /frontend/ folder in your template. However, updating astroid to a newer version would overwrite your modifications with that or core astroid files.
 
 Starting Astroid 1.1.3, You can override the frontend folder as well.
 
-If you'd like to override the the header layout file **header.php**
+If you'd like to override the header layout file **header.php**
 ```html
 ROOT/templates/astroid_template_zero/frontend/header.php
 ```
@@ -1097,7 +1097,7 @@ and that should do it, the overrides are applicable to all files under the front
 
 # Changelog
 
-Here is record of all notable changes made to a Astroid Framework.
+Here is a record of all notable changes made to an Astroid Framework.
 
 ## v2.0.2: 3-November-2018
 ## Updated
@@ -1145,8 +1145,8 @@ Review :: Add a review with rating's (demo: http://bit.ly/2ynSerL).
 Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 * Custom badges for articles (Editor's Choice, Best Seller, Best Price, Hot. Trending, Custom)
 * Open graph : Add custom open graph title, image and description for each article.
-* Column responsive settings : Manage width of each column for all bootstrap breakpoints.
-* Contact information icon color picker added : easily change color of the contact information section icons now.
+* Column responsive settings : Manage the width of each column for all bootstrap breakpoints.
+* Contact information icon color picker added : easily change the color of the contact information section icons now.
 * Custom color options in column level.
 * Refresh button added in media manager.
 * Menu module overrides added.
@@ -1184,7 +1184,7 @@ Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 
 ### Added
 * Column Level Class and ID
-* Users can use html tag in banner title input field.
+* Users can use HTML tag in the banner title input field.
 * Functionality to add Custom CSS and JS files. #15
 * Updated
 * FontAwesome updated to 5.3.1
@@ -1193,7 +1193,7 @@ Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 * Fixes
 * Coming Soon page fixed
 * Error page Typography fixed
-* Debug & Error reporting is now working on Error page
+* Debug & Error reporting is now working on the Error page
 * Setting export functionality fixed for Firefox alt text
 * Mobile menu issue fixed
 * Body background color issue fixed in boxed layout
@@ -1205,7 +1205,7 @@ Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 ## v1.2.1: 16-August-2018
 
 * Split title module chrome Added
-* Performance improvement in header
+* Performance improvement in the header
 * Duplicating Astroid Template issue resolved
 
 ## v1.2.0: 14-August-2018
@@ -1217,7 +1217,7 @@ Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 * Column Resizing Logic Updated
 * Font Awesome Library updated
 * Moved all astroid based templates params to #__astroid_templates table.
-* Footer section renamed to copyright section and merged in miscellaneous section
+* Footer section renamed to copyright section and merged in the miscellaneous section
 * Footer Color Option removed
 * Bug Fixes
 
@@ -1243,11 +1243,11 @@ Quote :: Add a beautiful quote with author's name (demo: http://bit.ly/2J0qYUj).
 
 * Removed Extra container from Stacked Layout
 * VK Social profile Added
-* Close icon(X) on offcanvas and mobile menu Added
+* Close icon(X) on off-canvas and mobile menu Added
 * Sticky header Improved
 * Favicon added on 404 page
 * Removed default location and phone number from Contact information
-* Removed extra margin on logo from Stacked Style 2
+* Removed extra margin on a logo from Stacked Style 2
 * Main menu Color improvement
 
 ## v1.1.0: 18-July-2018
