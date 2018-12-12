@@ -605,7 +605,7 @@ The settings also allow displaying number of the related article you want to dis
 You can also enable Social Share buttons under each article. You can use AddThis or ShareThis content sharing platform in order to add social buttons. 
 
 ##### AddThis: 
-AddThis provides an HTML and Javascript code that displays sharing tools on on your site. Customize the Share button you would like to use.
+AddThis provides an HTML and Javascript code that displays sharing tools on your site. Customize the Share button you would like to use.
 
 **How to Configure AddThis**
 
@@ -621,7 +621,7 @@ ShareThis button allows you to share content on your site. Customize the button 
 
 **How to Configure ShareThis**
 
-1. Register to ShareThis.
+1. Register to [ShareThis](https://platform.sharethis.com/login).
 2. Navigate to the Share Buttons > Inline Share Buttons tab on the left sidebar.
 3. Customize your share buttons accordingly.
 4. Get the property ID from the Property Settings page from the lower part of the left sidebar.
