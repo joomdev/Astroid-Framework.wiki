@@ -52,9 +52,11 @@ Color  | Here you can set the color of the animated element of a preloader.
 Background  | Here you can select the preloader background color which is to be displayed as a background for the preloader.
 Size  | This option allows you to set the size of the preloader.
 
-![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/preloader.gif)
 
 ![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader.png)
+
+***
+![preloader](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/preloader.gif)
 
 ![preloader style icon](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/preloader_style_icon.png)
 
@@ -77,9 +79,11 @@ Shape  | You can select Back to top Icon shape i.e. `Circle`, `Round` and `Squar
 ### Back To Top Button On Mobile
 By Default the Back to Top Button will be enabled on mobile, disable the button if you don’t want this feature in mobile view.
 
-![Backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/backtotop.gif)
 
 ![backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/back_to_top.png)
+***
+![Backtotop](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/backtotop.gif)
+
 Back To Top button is rendered from the following file, learn more about astroid overrides [here](#frontend-folder-overrides).
 ```html
 ROOT/templates/astroid_template_zero/frontend/backtotop.php
@@ -127,9 +131,10 @@ You can select from the dropdown list which Joomla! menu you’d like to publish
 ### Mobile Menu
 You can select from the dropdown list which Joomla! menu you’d like to publish as your mobile menu.
 
-![header](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/header.gif)
 
 ![Header settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_settings.png)
+***
+![header](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/header.gif)
 
 ### Logo Options
 You can select a logo for desktop view, mobile view and sticky header.
@@ -178,9 +183,9 @@ Option | Description
 Animation speed | Set a value by moving an indicator in a horizontal fashion.
 Easing  | You can select the animation from the dropdown list.
 
-![animation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/animation.gif)
-
 ![Header offcanvas settings](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/header_animation_settings.png)
+***
+![animation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/animation.gif)
 
 ## Colors
 This section allows you to style the color schemes on your site.
@@ -382,8 +387,9 @@ Letter Spacing | Set the needed distance between letters.
 Line Height | line-height property specifies the height of a line.
 Text Transform | Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
-![typography](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/typography.gif)
 ![bodytypogarphy](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/body_typography.png)
+***
+![typography](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/typography.gif)
 
 
 ### Menu Typography
@@ -682,8 +688,10 @@ In this section we have in all 20+ types of Predefined Social Profiles and also 
 
 More...
 
-![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/social.gif)   
+ 
 ![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/social.png)
+***
+![social](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/social.gif)  
 
 ## Miscellaneous
 
@@ -717,8 +725,9 @@ Open Hours | Add Opening hour here. Leave blank if not required.
 Address | Add your address here. Leave blank if not required.
 Display | Here you can choose to get the information (Phone number, mobile number, Email, Open hours and Address) displays with Text or Icons.
 
-![contactinformation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/contactinformation.gif)
 ![miscontact](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/contact_information.png)
+***
+![contactinformation](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/gif/contactinformation.gif)
 
 ### Coming Soon
 
