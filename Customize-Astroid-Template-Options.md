@@ -1,4 +1,4 @@
-Within an Astroid template there are template options files (xml) to manage all template options. These files include the information of parameters as well as tabs and field grouping. These files, allowing you to manage the full power of the Astroid Template!
+Within an Astroid template, there are template options files (XML) to manage all template options. These files include the information of parameters as well as tabs and field grouping. These files, allowing you to manage the full power of the Astroid Template!
 
 # Adding Template Options
 
@@ -6,7 +6,7 @@ In order to add custom template options create an xml file at `JOOMLA_ROOT/templ
 
 ## Naming XML
 
-The name of XML can be anything but xml with the same name of template will be preferable to prevent it from accidental update confliction. eg. If you are using `astroid_template_zero` then xml filename `zero.xml` is preferable. You file should be look like below:
+The name of XML can be anything but XML with the same name of the template will be preferable to prevent it from accidental update confliction. eg. If you are using `astroid_template_zero` then XML filename `zero.xml` is preferable. You file should look like below:
 
 `JOOMLA_ROOT/templates/YOUR_ASTROID_TEMPLATE/astroid/options/YOUR_XML_FILE.xml`
 
@@ -24,7 +24,7 @@ The primary tag of the file is:
 ```
 ### Adding new tab in Template Options Area
 
-In order to create a new tab you can use `<fieldset>` tag.
+In order to create a new tab, you can use `<fieldset>` tag.
 
 ```
 <fieldset
@@ -43,7 +43,7 @@ Additionally, each `<fieldset>` item can define the following attributes:
 |`label`|Required - Title/Label of Tab|
 |`name`|Required - A unique name(id) for tab|
 |`addfieldpath`|Required - In order to use Astroid framework's fields|
-|`icon`|Optional - Icon class, To display icon with tab Title/Label|
+|`icon`|Optional - Icon class, To display an icon with tab Title/Label|
 |`order`|Optional - To set tab order/position in the template options area|
 
 ### Grouping Fields in Tab
@@ -99,4 +99,4 @@ In order to add field(s) in existing tab simply copy the same `<fieldset>` tag c
 </form>
 ```
 
-This example will add a new field group in `Basic` options tab. Check out the full list of [Astroid Field Types](https://github.com/joomdev/Astroid-Framework/wiki/Documentation#field-types--example-codes)
+This example will add a new field group in the `Basic` options tab. Check out the full list of [Astroid Field Types](https://github.com/joomdev/Astroid-Framework/wiki/Documentation#field-types--example-codes)
