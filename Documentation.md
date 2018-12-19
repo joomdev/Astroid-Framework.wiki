@@ -602,7 +602,7 @@ The Author information is displayed underneath the article, the author informati
 ![Authorinfo](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/user.png)
 
 #### Article Rating: 
-Article rating/review shows the star rating for a single article and allows a user to give a star rating.
+Article rating/review shows the star rating for a single article and allow a user to give a star rating.This basically enhances the Joomla's core voting functionality feature which displays a drop down menu to rate the article, instead it modifies it by allowing the star functionality and also displays the number of votes received.
 
 #### Related Posts: 
 Allows you to display a list of related posts underneath the article post. The list is based on the meta keyword of the post which makes them more relevant and more likely to display. 
