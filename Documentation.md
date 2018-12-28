@@ -49,9 +49,9 @@ You can now navigate to `Extensions >> Templates >> Styles` and set Astroid as y
 Template options are divided into multiple sections and then subsections under them. You can see the sections on the left side of the screen and we will go through all the sections one by one.
 ## Basic
 Under the Basic section, you have the following settings
-#### Preloader
-#### Back to Top
-#### Layout Settings
+1. **Preloader**
+2. **Back to Top**
+3. **Layout Settings**
 
 
 ### Preloader
