@@ -16,6 +16,9 @@ Astroid framework is built with simplicity and ease of use in mind. Astroid lets
 | &nbsp;&nbsp;Chrome 64+&nbsp;&nbsp; | &nbsp;&nbsp;Firefox 58+&nbsp;&nbsp; | &nbsp;&nbsp;Edge 14+&nbsp;&nbsp; | &nbsp;&nbsp;Safari 10+ &nbsp;&nbsp; |
 
 # Installation
+
+## Template Installation
+
 We will be installing the template using Upload Feature in the Joomla Administration Control Panel.
 
 Be sure you have downloaded the template, (*You can get the latest copy at https://github.com/joomdev/Astroid-Framework/releases/latest*) and logged into Joomla Administrator Control Panel.
@@ -27,6 +30,16 @@ In order to Install, click the `browse for file` button and select the download 
 After installation, you will be notified with a success notification like the following screen.
 
 ![Installation Successfull](https://cdn.joomdev.com/documentation/astroid-framework/images/v2/sucess_installation.png)
+
+## Quickstart package Installation
+
+Quickstart is the exact template that is shown on the demo site. It comes with all Joomla CMS files and with all extensions, sample data, and images.
+> It is better to use quickstart packages if you do not currently have a website.
+The first step is to [download](https://github.com/joomdev/Astroid-Framework/releases/latest) the quickstart package you want to install.
+
+Follow below link for detail guidance on how to install the quickstart package
+https://www.joomdev.com/blog/entry/how-to-install-joomla-template-and-quickstart
+
 
 ## Setting Astroid as the default template
 
