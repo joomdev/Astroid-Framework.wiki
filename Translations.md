@@ -21,7 +21,8 @@ Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 # Upcoming Translations
 ### Czech
 ### German
-### Spanish
+### Spanish - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10862
+### Dutch - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10916
 
 
 
