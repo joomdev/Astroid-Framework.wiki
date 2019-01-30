@@ -23,7 +23,7 @@ Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 ### German
 ### Spanish - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10862
 ### Dutch - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10916
-
+### Russian - 
 
 
 If you'd like to help translate Astroid in your lanaguge, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
