@@ -17,13 +17,16 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 
 
+## Russian (ru-RU) :ru: 
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/ru-RU/astroid-ru-RU-j3x.zip).
+
+Thanks to _**Владимир Кузнецов**_ for helping out with the Russian translation.
 
 # Upcoming Translations
 ### Czech
 ### German
 ### Spanish - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10862
 ### Dutch - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10916
-### Russian - 
 
 
 If you'd like to help translate Astroid in your lanaguge, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
