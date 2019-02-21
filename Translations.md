@@ -4,6 +4,8 @@ Astroid is available in the following languages
 ## Arabic (ar-AA) :united_arab_emirates: 
 Download [here](https://github.com/joomdev/Astroid-Framework/blob/master/translations/ar-AA/astroid-ar-AA-j3x.zip).
 
+Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
+
 ## French (fr-FR) :fr:
 Download [here](https://github.com/joomdev/Astroid-Framework/blob/master/translations/fr-FR/astroid-fr-FR-j3x.zip).
 
