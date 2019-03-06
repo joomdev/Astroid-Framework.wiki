@@ -16,11 +16,15 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 
 Thanks to _**Belmin Hasanovic**_ at **www.mirinsoft.com** for helping out with the German translation.
 
+## Hebrew (he-IL) 
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/he-IL/astroid-he-IL-j3x.zip)
+
+Thanks to _**Abo Ola**_ for helping out with the Hebrew translation.
+
 ## Polish (pl-PL) :poland: 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/pl-PL/astroid-pl-PL-j3x.zip).
 
 Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
-
 
 ## Russian (ru-RU) :ru: 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/ru-RU/astroid-ru-RU-j3x.zip).
