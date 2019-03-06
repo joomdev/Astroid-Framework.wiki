@@ -16,7 +16,7 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 
 Thanks to _**Belmin Hasanovic**_ at **www.mirinsoft.com** for helping out with the German translation.
 
-## Hebrew (he-IL) 
+## Hebrew (he-IL) 🇮🇱 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/he-IL/astroid-he-IL-j3x.zip)
 
 Thanks to _**Abo Ola**_ for helping out with the Hebrew translation.
