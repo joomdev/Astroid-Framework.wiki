@@ -39,7 +39,6 @@ Thanks to _**Владимир Кузнецов**_ for helping out with the Russi
 
 # Upcoming Translations
 ### Czech
-### Dutch - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10916
 ### German
 ### Spanish - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10862
 ### Swedish
