@@ -6,6 +6,12 @@ Download [here](https://github.com/joomdev/Astroid-Framework/blob/master/transla
 
 Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
+## Dutch (nl-NL) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1f3-1f1f1.png" alt="dutch-flag" width="24px" height="24px" /></sup>
+ 
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/nl-NL/astroid-nl-NL-j3x.zip).
+
+Thanks to _**Sandro Janke**_ for helping out with the Dutch translation.
+
 ## French (fr-FR) :fr:
 Download [here](https://github.com/joomdev/Astroid-Framework/blob/master/translations/fr-FR/astroid-fr-FR-j3x.zip).
 
@@ -16,7 +22,7 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 
 Thanks to _**Belmin Hasanovic**_ at **www.mirinsoft.com** for helping out with the German translation.
 
-## Hebrew (he-IL) 🚩 
+## Hebrew (he-IL) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1ee-1f1f1.png" alt="hebrew-flag" width="24" height="24" /></sup> 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/he-IL/astroid-he-IL-j3x.zip)
 
 Thanks to _**Abo Ola**_ for helping out with the Hebrew translation.
