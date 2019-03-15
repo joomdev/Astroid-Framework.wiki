@@ -46,7 +46,6 @@ Thanks to _**Rafael Jimenez**_ for helping out with the Spanish translation.
 # Upcoming Translations
 ### Czech
 ### German
-### Spanish - https://www.joomdev.com/forum/astroid-framework/2029-help-translate-astroid#10862
 ### Swedish
 
 
