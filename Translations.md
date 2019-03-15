@@ -37,6 +37,12 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 
 Thanks to _**Владимир Кузнецов**_ for helping out with the Russian translation.
 
+## Spanish (es-ES) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1ea-1f1f8.png" alt="spanish-flag" width="24px" height="24px" /></sup>
+
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/es-ES/astroid-es-ES-j3x.zip).
+
+Thanks to _**Rafael Jimenez**_ for helping out with the Spanish translation.
+
 # Upcoming Translations
 ### Czech
 ### German
@@ -44,7 +50,7 @@ Thanks to _**Владимир Кузнецов**_ for helping out with the Russi
 ### Swedish
 
 
-If you'd like to help translate Astroid in your lanaguge, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
+If you'd like to help translate Astroid in your language, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
 
 
-_P.S. we know flags don't represent languages, however they just make this boring page a little exciting :-)._
+_P.S. We know flags don't represent languages, however, they just make this boring page a little exciting :-)._
