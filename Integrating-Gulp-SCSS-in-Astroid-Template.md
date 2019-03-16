@@ -72,7 +72,7 @@ In order to load `stylesheet.css` into Astroid template open `index.php` file lo
 $template->loadTemplateCSS('custom.css');
 ```
 
-To load `stylesheet.min.css`, Add  file into `function`. See below
+To load `stylesheet.css`, Add  file into `function`. See below
 
 ```php
 // Astroid Assets
