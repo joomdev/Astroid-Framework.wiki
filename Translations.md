@@ -48,7 +48,6 @@ Thanks to _**Rafael Jimenez**_ for helping out with the Spanish translation.
 ### German
 ### Swedish
 
-
 If you'd like to help translate Astroid in your language, visit the [Transifex](https://www.transifex.com/joomdev/astroid-framework/) page or email us at info@joomdev.com.
 
 
