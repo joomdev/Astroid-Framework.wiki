@@ -43,6 +43,12 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 
 Thanks to _**Rafael Jimenez**_ for helping out with the Spanish translation.
 
+## Ukrainian (uk-UA) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1fa-1f1e6.png" alt="ukraine-flag" width="24px" height="24px" /></sup>
+
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/uk-UA/astroid-uk-UA-j3x.zip).
+
+Thanks to _**Anatolii Berger**_ for helping out with the Ukranian translation.
+
 # Upcoming Translations
 ### Czech
 ### Swedish
