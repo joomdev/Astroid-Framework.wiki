@@ -8,9 +8,9 @@ Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
 ## Dutch (nl-NL) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1f3-1f1f1.png" alt="dutch-flag" width="24px" height="24px" /></sup>
  
-Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/nl-NL/astroid-nl-NL-j3x.zip).
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/nl-NL/astroid-nl-NL-j3x-V1.0.1.zip)(_version 1.0.1, updated 11th July 2019_)
 
-Thanks to _**Sandro Janke**_ for helping out with the Dutch translation.
+Thanks to _**Sandro Janke**_ & _**Jeroen Moolenschot of www.joomill.nl**_ for helping out with the Dutch translation.
 
 ## French (fr-FR) :fr:
 Download [here](https://github.com/joomdev/Astroid-Framework/blob/master/translations/fr-FR/astroid-fr-FR-j3x.zip).
@@ -28,7 +28,7 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 Thanks to _**Abo Ola**_ for helping out with the Hebrew translation.
 
 ## Polish (pl-PL) :poland: 
-Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/pl-PL/astroid-pl-PL-j3x.zip).
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/pl-PL/astroid-pl-PL-j3x-v1.0.1.zip) (_version 1.0.1, updated 11th July 2019_)
 
 Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 
