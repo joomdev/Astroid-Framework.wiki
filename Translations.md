@@ -26,7 +26,7 @@ Thanks to _**Belmin Hasanovic**_ at **www.mirinsoft.com** for helping out with t
 ## Greek(el-GR) :greece: 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/el-GR/astroid-el-GR-j3x.zip) (_version 1.0.0, updated 15th July 2019_)
 
-Thanks to _**Dariusz Tokarz**_ for helping out with the Greek translation.
+Thanks to _**Theodoros Emmanouilidis**_ for helping out with the Greek translation.
 
 ## Hebrew (he-IL) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1ee-1f1f1.png" alt="hebrew-flag" width="24" height="24" /></sup> 
 Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/he-IL/astroid-he-IL-j3x-V1.0.1.zip) (_version 1.0.1, updated 15th July 2019_)
