@@ -24,7 +24,7 @@ Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translat
 Thanks to _**Belmin Hasanovic**_ at **www.mirinsoft.com** for helping out with the German translation.
 
 ## Greek(el-GR) :greece: 
-Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/el-GR/astroid-el-GR-j3x.zip) (_version 1.0.0, updated 15th July 2019_)
+Download [here](https://github.com/joomdev/Astroid-Framework/raw/master/translations/el-GR/astroid-el-GR-j3x.zip) 
 
 Thanks to _**Theodoros Emmanouilidis**_ for helping out with the Greek translation.
 
