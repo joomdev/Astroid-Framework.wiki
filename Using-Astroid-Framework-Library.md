@@ -25,7 +25,7 @@
 
 ### `Astroid\Framework::getDocument()`
 
-Returns (`Astroid\Document`) the current template document. Actually, this is not Joomla! Document (`Factory::getDocument`)  but something is similar to that. You can add Meta data, Javascript, Stylesheet to the template at any point of code from any extension. You can create your custom template options and load from frontend folder with `include` function. See [Overriding in Astroid](/#).
+Returns (`Astroid\Document`) the current template document. Actually, this is not Joomla! Document (`Factory::getDocument`)  but something is similar to that. You can add Meta data, Javascript, Stylesheet to the template at any point of code from any extension. You can create your custom template options and load from frontend folder with `include` function. See [Overriding in Astroid](https://docs.joomdev.com/article/frontend-folder-overrides/).
 
 
 
@@ -112,10 +112,11 @@ $document = Astroid\Framework::getDocument();
   
 - To load a **Layout** (Frontend Partial).
 
-  To load a partial layout, See [Overriding in Astroid](/#) for more detail. This function look up following folder locations to load desired layout.
+  To load a partial layout, See [Overriding in Astroid](https://docs.joomdev.com/article/frontend-folder-overrides/) for more detail. This function look up following folder locations to load desired layout.
 
   1. `templates/ACTIVE_TEMPLATE/html/frontend`
   2. `libraries/astroid/framework/frontend`
+
 
   ```php
   $document->include($name, $data = [], $return = false);
