@@ -18,3 +18,12 @@
 
 - ###### [Integrating Gulp SCSS](https://github.com/joomdev/Astroid-Framework/wiki/Integrating-Gulp-SCSS-in-Astroid-Template)
 
+##### [Support](https://www.joomdev.com/forum/astroid-framework)
+
+##### [Documentation](https://docs.joomdev.com/category/astroid-user-manual)
+
+##### [Tutorials](https://www.youtube.com/playlist?list=PLv9TlpLcSZTBBVpJqe3SdJ34A6VvicXqM)
+
+##### [Templates](https://www.joomdev.com/products/templates)
+
+##### [Translations](https://github.com/joomdev/Astroid-Framework/wiki/Translations)
