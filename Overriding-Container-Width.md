@@ -1,5 +1,7 @@
 Before overriding anything in Asstroid scss please see [Styling in Astroid Framework](https://github.com/joomdev/Astroid-Framework/wiki/Styling-in-Astroid-Framework). You can manage widths of container by several ways in Astroid.
 
+See also [Section Container Types](https://github.com/joomdev/Astroid-Framework/wiki/Section-Container-Types-in-Astroid-Framework)
+
 ### Overriding default width
 
 So, you can override any existing Bootstrap or Astroid variable by creating file `TEMPLATE_ROOT/scss/custom/variable_overrides.scss`
