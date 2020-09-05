@@ -1,4 +1,4 @@
-Before overriding anything in Asstroid scss please see [Styling in Astroid Framework](https://github.com/joomdev/Astroid-Framework/wiki/Styling-in-Astroid-Framework). You can manage widths of container by several methods in Astroid.
+Before overriding anything in Asstroid scss please see [Styling in Astroid Framework](https://github.com/joomdev/Astroid-Framework/wiki/Styling-in-Astroid-Framework). You can manage widths of container by several ways in Astroid.
 
 ### Overriding default width
 
