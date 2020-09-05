@@ -28,7 +28,7 @@ This article briefly describes the use of CSS/SCSS in Astroid. First of all, we 
 
 
 
-​		**NOTE: ** To render `scss` everytime while editing, You must enable `debug` mode from Astroid system plugin.
+​		**NOTE:** To render `scss` everytime while editing, You must enable `debug` mode from Astroid system plugin.
 
 
 
