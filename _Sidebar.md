@@ -12,6 +12,8 @@
 
 ##### FAQ
 
+- ###### [Migrating to v2.4x](https://github.com/joomdev/Astroid-Framework/wiki/Migrating-to-v2.4x)
+
 - ###### [Types of Container](https://github.com/joomdev/Astroid-Framework/wiki/Section-Container-Types-in-Astroid-Framework)
 
 - ###### [Customizing Containers](https://github.com/joomdev/Astroid-Framework/wiki/Overriding-Container-Width)
