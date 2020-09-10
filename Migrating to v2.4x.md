@@ -15,6 +15,7 @@ The reason for so many breaks, is major rewrite in the core library of Astroid, 
    - [Change `index.php` code](https://github.com/joomdev/Astroid-Framework/wiki/Joomla-Template-Development-with-Astroid-Framework#folder-structure).
    - [Template folder structure](https://github.com/joomdev/Astroid-Framework/wiki/Joomla-Template-Development-with-Astroid-Framework#folder-structure).
    - Remove `options` folder from `astroid` folder
+   - Remove `vendor`, `jui` folders and `script.js` file from `js` folder
 
 2. ##### Update Frontend
 
