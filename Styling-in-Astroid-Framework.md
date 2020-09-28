@@ -21,8 +21,8 @@ This article briefly describes the use of CSS/SCSS in Astroid. First of all, we 
 
 
 - Astroid first tries to load `scss` variables overrides from `TEMPLATE_PATH/scss/custom/variable_overrides.scss` (*if exists*) and `TEMPLATE_PATH/scss/variable_overrides.scss` (*if exists*) before loading all dependencies. Astroid provides overriding `scss` variables on 3 different levels. User can also override variables throw Astroid admin (Template Options).
-- Astroid first loads Bootstrap dependencies from `vendor/bootstrap/scss/bootsrap`
-- Astroid will load Astroid dependencies (Header, Offcanvas, Menu, Megamenu, etc.) after Bootstrap from `vendor/astroid/scss/astroid`
+- Astroid first loads Bootstrap dependencies from `media/astroid/assets/vendor/bootstrap/scss/bootsrap.scss`
+- Astroid will load Astroid dependencies (Header, Offcanvas, Menu, Megamenu, etc.) after Bootstrap from `media/astroid/assets/vendor/astroid/scss/astroid.scss`
 - After that, Astroid tries to load the main style (`style.css`) of the template Astroid. If `TEMPLATE_PATH/scss/style.scss` is present, it will be loaded by Astroid. Now there are no strict rules to code in the `style.scss`, You can write code in it according to your convenience.
 - And finally Astroid attempts to load `custom.scss` from `TEMPLATE_PATH/scss/custom/custom.scss` (*if exists*).
 
