@@ -8,20 +8,20 @@ The reason for so many breaks, is major rewrite in the core library of Astroid, 
 
    As all the dependencies have been moved from the template to the framework level, then we do not need some of these things, if we have not written some custom code in it. Also, Joomdev has [release all of its templates](https://www.joomdev.com/blog/entry/22-joomla-templates-upgraded?source=wiki) with Astroid `2.4.x` compatibility. You can also update your Astroid based template using folllowing steps. 
 
-   - Remove `astroid` and `bootstrap` folders from `scss`
-   - Remove `@import` of `astroid` and `bootstrap` and dependencies from `style.scss`
-   - Move `frontend` folder to `html/frontend`
-   - Remove files from `frontend` folder those never customized or edited.
-   - [Change `index.php` code](https://github.com/joomdev/Astroid-Framework/wiki/Joomla-Template-Development-with-Astroid-Framework#folder-structure).
-   - [Template folder structure](https://github.com/joomdev/Astroid-Framework/wiki/Joomla-Template-Development-with-Astroid-Framework#folder-structure).
-   - Remove `options` folder from `astroid` folder
-   - Remove `vendor`, `jui` folders and `script.js` file from `js` folder
+   * Remove `astroid` and `bootstrap` folders from `scss`
+   * Remove `@import` of `astroid` and `bootstrap` and dependencies from `style.scss`
+   * Move `frontend` folder to `html/frontend`
+   * Remove files from `frontend` folder those never customized or edited.
+   * [Change `index.php` code](https://github.com/joomdev/Astroid-Framework/wiki/Joomla-Template-Development-with-Astroid-Framework#folder-structure).
+   * [Template folder structure](https://github.com/joomdev/Astroid-Framework/wiki/Joomla-Template-Development-with-Astroid-Framework#folder-structure).
+   * Remove `options` folder from `astroid` folder
+   * Remove `vendor`, `jui` folders and `script.js` file from `js` folder
 
 2. #### Update Frontend
 
-   - If you are using following classes `AstroidFramework`, `AstroidFrameworkTemplate`, `AstroidFrameworkHelper`, `AstroidFrameworkConstants`, `AstroidMenu` in your code then you must update these library code before getting completely depriciate. See [Using Astroid\Framework](https://github.com/joomdev/Astroid-Framework/wiki/Using-Astroid-Framework-Library)
+   * If you are using following classes `AstroidFramework`, `AstroidFrameworkTemplate`, `AstroidFrameworkHelper`, `AstroidFrameworkConstants`, `AstroidMenu` in your code then you must update these library code before getting completely depriciate. See [Using Astroid\Framework](https://github.com/joomdev/Astroid-Framework/wiki/Using-Astroid-Framework-Library)
 
-   - All following `jimport` are depriciated.
+   * All following `jimport` are depriciated.
 
      ```php
      jimport('astroid.framework.astroid');
@@ -42,7 +42,7 @@ The reason for so many breaks, is major rewrite in the core library of Astroid, 
 
      
 
-   - Getting Template Params
+   * Getting Template Params
 
      In frontend folder, Old code:
 
@@ -58,7 +58,7 @@ The reason for so many breaks, is major rewrite in the core library of Astroid, 
      $value = $pamams->get('variable', 'default');
      ```
 
-   - Loading sublayout
+   * Loading sublayout
 
      Old Way:
 
@@ -77,7 +77,7 @@ The reason for so many breaks, is major rewrite in the core library of Astroid, 
      $document->include('header.sticky');
      ```
 
-   - Using Menu
+   * Using Menu
 
      Old code:
 
