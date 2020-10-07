@@ -4,7 +4,7 @@ With `v2.4.x`, we aim to have no dependencies on template level and also have no
 
 The reason for so many breaks, is major rewrite in the core library of Astroid, which was very important to keep in mind the future of framework. Here are some most important changes are summarized below that you should be aware while moving from `v2.3.x` to `v2.4.x`.
 
-1. ##### Update Your Template
+1. #### Update Your Template
 
    As all the dependencies have been moved from the template to the framework level, then we do not need some of these things, if we have not written some custom code in it. Also, Joomdev has [release all of its templates](https://www.joomdev.com/blog/entry/22-joomla-templates-upgraded?source=wiki) with Astroid `2.4.x` compatibility. You can also update your Astroid based template using folllowing steps. 
 
@@ -17,7 +17,7 @@ The reason for so many breaks, is major rewrite in the core library of Astroid, 
    - Remove `options` folder from `astroid` folder
    - Remove `vendor`, `jui` folders and `script.js` file from `js` folder
 
-2. ##### Update Frontend
+2. #### Update Frontend
 
    - If you are using following classes `AstroidFramework`, `AstroidFrameworkTemplate`, `AstroidFrameworkHelper`, `AstroidFrameworkConstants`, `AstroidMenu` in your code then you must update these library code before getting completely depriciate. See [Using Astroid\Framework](https://github.com/joomdev/Astroid-Framework/wiki/Using-Astroid-Framework-Library)
 
